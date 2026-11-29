@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T03:17:20.134Z",
+ "generatedAt": "2026-11-29T03:17:24.073Z",
  "reports": {
   "@0xinsider/sdk": {
    "name": "@0xinsider/sdk",
@@ -2690,6 +2690,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:39.887Z"
   },
+  "@azure/abort-controller": {
+   "name": "@azure/abort-controller",
+   "version": "2.2.0",
+   "description": "Microsoft Azure SDK for JavaScript - Aborter",
+   "weeklyDownloads": 37162649,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 44,
+   "totalBytes": 32364,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (12 files)",
+     "severity": "high",
+     "file": "dist/browser/AbortError.js.map",
+     "occurrences": 12,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:21.710Z"
+  },
   "@azure/mcp": {
    "name": "@azure/mcp",
    "version": "4.0.0-beta.10",
@@ -2949,6 +2977,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-26T03:17:24.564Z"
   },
+  "@better-auth/core": {
+   "name": "@better-auth/core",
+   "version": "1.7.29",
+   "description": "The most comprehensive authentication framework for TypeScript.",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 367,
+   "totalBytes": 1392217,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:23.868Z"
+  },
   "@better-auth/mcp": {
    "name": "@better-auth/mcp",
    "version": "1.7.28",
@@ -2967,6 +3014,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-26T03:17:24.220Z"
+  },
+  "@better-auth/utils": {
+   "name": "@better-auth/utils",
+   "version": "0.5.1",
+   "description": "A collection of utilities for better-auth",
+   "weeklyDownloads": 23980819,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 59,
+   "totalBytes": 72951,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:21.044Z"
   },
   "@bike4mind/cli": {
    "name": "@bike4mind/cli",
@@ -3079,6 +3145,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-20T03:17:25.785Z"
+  },
+  "@bufbuild/protobuf": {
+   "name": "@bufbuild/protobuf",
+   "version": "2.17.0",
+   "description": "Protocol Buffers for ECMAScript. Fully compliant with the Protobuf conformance tests.",
+   "weeklyDownloads": 41029951,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 363,
+   "totalBytes": 1994015,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:14.181Z"
   },
   "@buildvision/nest-sdk-generator": {
    "name": "@buildvision/nest-sdk-generator",
@@ -4653,6 +4738,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-23T03:17:17.231Z"
   },
+  "@eslint/mcp": {
+   "name": "@eslint/mcp",
+   "version": "0.3.17",
+   "description": "MCP server for ESLint",
+   "weeklyDownloads": 55986,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 5,
+   "totalBytes": 19962,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:13.273Z"
+  },
   "@expo/cli": {
    "name": "@expo/cli",
    "version": "58.1.20",
@@ -5243,6 +5347,42 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:03.458Z"
+  },
+  "@hookform/resolvers": {
+   "name": "@hookform/resolvers",
+   "version": "7.0.9",
+   "description": "React Hook Form validation resolvers: Yup, Joi, Superstruct, Zod, Vest, Class Validator, io-ts, Nope, computed-types, TypeBox, arktype, Typanion, Effect-TS and VineJS",
+   "weeklyDownloads": 51166626,
+   "grade": "C",
+   "score": 66,
+   "fileCount": 436,
+   "totalBytes": 1217108,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 1
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (84 files)",
+     "severity": "high",
+     "file": "ajv/dist/ajv.js.map",
+     "occurrences": 84,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "test-coverage",
+     "title": "Coverage / test output (25 files)",
+     "severity": "low",
+     "file": "ajv/src/__tests__/__snapshots__/ajv-errors.ts.snap",
+     "occurrences": 25,
+     "advice": "Coverage output bloats the package and can embed full source."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:13.778Z"
   },
   "@hostinger/mcp": {
    "name": "@hostinger/mcp",
@@ -5982,6 +6122,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:35.869Z"
+  },
+  "@jest/core": {
+   "name": "@jest/core",
+   "version": "30.5.2",
+   "description": "Delightful JavaScript Testing.",
+   "weeklyDownloads": 56853997,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 6,
+   "totalBytes": 148809,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:16.496Z"
   },
   "@jongleberry/vurst-prompt": {
    "name": "@jongleberry/vurst-prompt",
@@ -9699,6 +9858,44 @@
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:17.212Z"
   },
+  "@oxc-parser/binding-linux-x64-musl": {
+   "name": "@oxc-parser/binding-linux-x64-musl",
+   "version": "0.160.0",
+   "description": "Oxc Parser Node API",
+   "weeklyDownloads": 39614941,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 3,
+   "totalBytes": 2454892,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:19.534Z"
+  },
+  "@oxlint/binding-linux-x64-gnu": {
+   "name": "@oxlint/binding-linux-x64-gnu",
+   "version": "1.95.0",
+   "description": "Linter for the JavaScript Oxidation Compiler",
+   "weeklyDownloads": 40552403,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 3,
+   "totalBytes": 16400906,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:20.575Z"
+  },
   "@oxy.so/core": {
    "name": "@oxy.so/core",
    "version": "7.55.0",
@@ -9800,6 +9997,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:45:44.765Z"
+  },
+  "@peculiar/utils": {
+   "name": "@peculiar/utils",
+   "version": "4.1.1",
+   "description": "Modern byte, encoding, integer, converter registry, and PEM utilities for TypeScript projects.",
+   "weeklyDownloads": 29851197,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 59,
+   "totalBytes": 115687,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:18.692Z"
   },
   "@perplexity-ai/mcp-server": {
    "name": "@perplexity-ai/mcp-server",
@@ -10941,6 +11157,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:39.115Z"
   },
+  "@slack/types": {
+   "name": "@slack/types",
+   "version": "3.3.1",
+   "description": "Shared type definitions for the Node Slack SDK",
+   "weeklyDownloads": null,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 171,
+   "totalBytes": 271904,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (84 files)",
+     "severity": "medium",
+     "file": "dist/events/agent.d.ts.map",
+     "occurrences": 84,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:23.731Z"
+  },
   "@smartytalent/api-client": {
    "name": "@smartytalent/api-client",
    "version": "0.9.83",
@@ -11187,6 +11431,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:45:54.723Z"
   },
+  "@supabase/realtime-js": {
+   "name": "@supabase/realtime-js",
+   "version": "2.119.2",
+   "description": "Listen to realtime updates to your PostgreSQL database",
+   "weeklyDownloads": 65797026,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 143,
+   "totalBytes": 765986,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (60 files)",
+     "severity": "medium",
+     "file": "dist/main/phoenix/channelAdapter.d.ts.map",
+     "occurrences": 60,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:15.199Z"
+  },
   "@supabase/storage-js": {
    "name": "@supabase/storage-js",
    "version": "2.119.2",
@@ -11222,6 +11494,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:19.493Z"
+  },
+  "@supabase/supabase-js": {
+   "name": "@supabase/supabase-js",
+   "version": "2.119.2",
+   "description": "Isomorphic Javascript SDK for Supabase",
+   "weeklyDownloads": 63865318,
+   "grade": "C",
+   "score": 71,
+   "fileCount": 45,
+   "totalBytes": 676866,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (8 files)",
+     "severity": "high",
+     "file": "dist/cors.cjs.map",
+     "occurrences": 8,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:15.680Z"
   },
   "@supercode-sh/claude-install-mac": {
    "name": "@supercode-sh/claude-install-mac",
@@ -11326,6 +11626,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:19.680Z"
+  },
+  "@swc/core-linux-x64-gnu": {
+   "name": "@swc/core-linux-x64-gnu",
+   "version": "1.16.22",
+   "description": "Super-fast alternative for babel",
+   "weeklyDownloads": 46895211,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 4,
+   "totalBytes": 10775309,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:16.121Z"
   },
   "@syncfusion/ej2-interactive-chat": {
    "name": "@syncfusion/ej2-interactive-chat",
@@ -11782,6 +12101,42 @@
    "withheld": 0,
    "scannedAt": "2026-11-20T03:17:22.561Z"
   },
+  "@tanstack/history": {
+   "name": "@tanstack/history",
+   "version": "1.162.5",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": 28928658,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 9,
+   "totalBytes": 128058,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/cjs/index.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/esm/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:19.290Z"
+  },
   "@tanstack/openai-base": {
    "name": "@tanstack/openai-base",
    "version": "1.1.0",
@@ -11809,6 +12164,118 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:13.068Z"
+  },
+  "@tanstack/react-store": {
+   "name": "@tanstack/react-store",
+   "version": "0.11.4",
+   "description": "Framework agnostic type-safe store w/ reactive framework adapters",
+   "weeklyDownloads": 38567409,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 56,
+   "totalBytes": 65001,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (14 files)",
+     "severity": "high",
+     "file": "dist/_useStore.cjs.map",
+     "occurrences": 14,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:14.977Z"
+  },
+  "@tanstack/router-plugin": {
+   "name": "@tanstack/router-plugin",
+   "version": "1.170.0",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": 22392384,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 181,
+   "totalBytes": 726072,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (44 files)",
+     "severity": "high",
+     "file": "dist/cjs/core/code-splitter/compilers.cjs.map",
+     "occurrences": 44,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:22.671Z"
+  },
+  "@tanstack/store": {
+   "name": "@tanstack/store",
+   "version": "0.11.3",
+   "description": "Framework agnostic type-safe store w/ reactive framework adapters",
+   "weeklyDownloads": 41215240,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 46,
+   "totalBytes": 144618,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (10 files)",
+     "severity": "high",
+     "file": "dist/alien.cjs.map",
+     "occurrences": 10,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:14.748Z"
+  },
+  "@tanstack/virtual-file-routes": {
+   "name": "@tanstack/virtual-file-routes",
+   "version": "1.162.0",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": null,
+   "grade": "B",
+   "score": 76,
+   "fileCount": 25,
+   "totalBytes": 33400,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (4 files)",
+     "severity": "high",
+     "file": "dist/cjs/api.cjs.map",
+     "occurrences": 4,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:23.559Z"
   },
   "@tardie/ai-anthropic": {
    "name": "@tardie/ai-anthropic",
@@ -14654,6 +15121,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:13.661Z"
   },
+  "basic-ftp": {
+   "name": "basic-ftp",
+   "version": "6.2.6",
+   "description": "FTP client for Node.js, supports FTPS over TLS, IPv6, Async/Await, and Typescript.",
+   "weeklyDownloads": 30534082,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 35,
+   "totalBytes": 158615,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:22.174Z"
+  },
   "bedrock-agentcore": {
    "name": "bedrock-agentcore",
    "version": "0.4.7",
@@ -14866,6 +15352,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-20T03:17:07.434Z"
+  },
+  "bs-logger": {
+   "name": "bs-logger",
+   "version": "0.2.6",
+   "description": "Bare simple logger for NodeJS",
+   "weeklyDownloads": 28481958,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 24,
+   "totalBytes": 47815,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:22.805Z"
   },
   "call-ai": {
    "name": "call-ai",
@@ -15426,6 +15931,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:29.770Z"
   },
+  "code-block-writer": {
+   "name": "code-block-writer",
+   "version": "13.0.3",
+   "description": "A simple code writer that assists with formatting and visualizing blocks of code.",
+   "weeklyDownloads": 38181700,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 29,
+   "totalBytes": 115202,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (16 files)",
+     "severity": "medium",
+     "file": "esm/_dnt.test_shims.d.ts.map",
+     "occurrences": 16,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:14.335Z"
+  },
   "codex-multi-profile": {
    "name": "codex-multi-profile",
    "version": "2.0.1",
@@ -15642,6 +16175,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-20T03:17:07.622Z"
   },
+  "copy-anything": {
+   "name": "copy-anything",
+   "version": "4.1.5",
+   "description": "An optimised way to copy'ing an object. A small and simple integration",
+   "weeklyDownloads": 31142720,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 5,
+   "totalBytes": 20090,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:22.293Z"
+  },
   "csstype": {
    "name": "csstype",
    "version": "3.2.4",
@@ -15660,6 +16212,50 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:11.919Z"
+  },
+  "ctx7": {
+   "name": "ctx7",
+   "version": "0.13.1",
+   "description": "Context7 CLI - Fetch documentation context and configure Context7",
+   "weeklyDownloads": 51647,
+   "grade": "C",
+   "score": 58,
+   "fileCount": 10,
+   "totalBytes": 466771,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 1,
+    "low": 3
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/chunk-NDNTSDSE.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/auth-IUR2OAYO.js.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 3,
+   "scannedAt": "2026-11-29T03:17:13.562Z"
   },
   "cz-git": {
    "name": "cz-git",
@@ -15793,6 +16389,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:34.481Z"
   },
+  "deepmerge-ts": {
+   "name": "deepmerge-ts",
+   "version": "8.0.2",
+   "description": "Deeply merge 2 or more objects respecting type information.",
+   "weeklyDownloads": 33651544,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 8,
+   "totalBytes": 264762,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:22.455Z"
+  },
   "direction": {
    "name": "direction",
    "version": "2.0.1",
@@ -15811,6 +16426,61 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:16.910Z"
+  },
+  "drizzle-kit": {
+   "name": "drizzle-kit",
+   "version": "0.31.11",
+   "description": "Drizzle Kit is a CLI migrator tool for Drizzle ORM. It is probably the one and only tool that lets you completely automatically generate SQL migrations and covers ~95% of the common cases like deletio",
+   "weeklyDownloads": 38201594,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 13,
+   "totalBytes": 10267562,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:19.866Z"
+  },
+  "drizzle-orm": {
+   "name": "drizzle-orm",
+   "version": "0.45.4",
+   "description": "Drizzle ORM package for SQL databases",
+   "weeklyDownloads": 45603083,
+   "grade": "C",
+   "score": 58,
+   "fileCount": 2690,
+   "totalBytes": 10517974,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (877 files)",
+     "severity": "high",
+     "file": "sql/functions/aggregate.cjs.map",
+     "occurrences": 877,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (19 files)",
+     "severity": "medium",
+     "file": "batch.js.map",
+     "occurrences": 19,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:18.501Z"
   },
   "dropbox": {
    "name": "dropbox",
@@ -16027,6 +16697,78 @@
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:18.751Z"
   },
+  "embla-carousel": {
+   "name": "embla-carousel",
+   "version": "8.6.0",
+   "description": "A lightweight carousel library with fluid motion and great swipe precision",
+   "weeklyDownloads": 28158240,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 123,
+   "totalBytes": 489743,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "cjs/embla-carousel.cjs.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "esm/embla-carousel.esm.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:23.426Z"
+  },
+  "embla-carousel-reactive-utils": {
+   "name": "embla-carousel-reactive-utils",
+   "version": "8.6.0",
+   "description": "Reactive utilities for Embla Carousel",
+   "weeklyDownloads": 27085613,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 15,
+   "totalBytes": 34372,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "cjs/embla-carousel-reactive-utils.cjs.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "esm/embla-carousel-reactive-utils.esm.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:19.056Z"
+  },
   "emittery": {
    "name": "emittery",
    "version": "2.2.0",
@@ -16064,6 +16806,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:08.530Z"
+  },
+  "eslint-import-resolver-typescript": {
+   "name": "eslint-import-resolver-typescript",
+   "version": "4.4.5",
+   "description": "This plugin adds `TypeScript` support to `eslint-plugin-import`",
+   "weeklyDownloads": 60222545,
+   "grade": "B",
+   "score": 89,
+   "fileCount": 23,
+   "totalBytes": 59971,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (6 files)",
+     "severity": "medium",
+     "file": "lib/constants.js.map",
+     "occurrences": 6,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:15.758Z"
   },
   "eve": {
    "name": "eve",
@@ -16508,6 +17278,25 @@
    ],
    "withheld": 9,
    "scannedAt": "2026-11-25T03:17:35.043Z"
+  },
+  "fork-ts-checker-webpack-plugin": {
+   "name": "fork-ts-checker-webpack-plugin",
+   "version": "9.2.0",
+   "description": "Runs typescript type checker and linter on separate process.",
+   "weeklyDownloads": 24806051,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 168,
+   "totalBytes": 214168,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:19.712Z"
   },
   "get-tsconfig": {
    "name": "get-tsconfig",
@@ -17025,6 +17814,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:06.650Z"
   },
+  "interpret": {
+   "name": "interpret",
+   "version": "3.1.1",
+   "description": "A dictionary of file extensions and associated module loaders.",
+   "weeklyDownloads": 42270351,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 6,
+   "totalBytes": 21458,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:18.010Z"
+  },
   "is-in-ci": {
    "name": "is-in-ci",
    "version": "2.0.0",
@@ -17062,6 +17870,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T03:17:17.706Z"
+  },
+  "is-what": {
+   "name": "is-what",
+   "version": "5.5.7",
+   "description": "JS type check (TypeScript supported) functions like `isPlainObject() isArray()` etc. A simple & small integration.",
+   "weeklyDownloads": 25781717,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 91,
+   "totalBytes": 37724,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:19.124Z"
   },
   "jackspeak": {
    "name": "jackspeak",
@@ -17410,6 +18237,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-17T03:17:24.446Z"
+  },
+  "kubernetes-mcp-server": {
+   "name": "kubernetes-mcp-server",
+   "version": "0.1.3",
+   "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+   "weeklyDownloads": 51105,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 4,
+   "totalBytes": 114204,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:12.374Z"
   },
   "langchain": {
    "name": "langchain",
@@ -18781,6 +19627,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:16.189Z"
   },
+  "openapi-types": {
+   "name": "openapi-types",
+   "version": "12.1.3",
+   "description": "Types for OpenAPI documents.",
+   "weeklyDownloads": 24088324,
+   "grade": "A",
+   "score": 94,
+   "fileCount": 7,
+   "totalBytes": 32718,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:21.487Z"
+  },
   "openapi-zod-ts": {
    "name": "openapi-zod-ts",
    "version": "2.4.0",
@@ -18904,6 +19778,44 @@
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:16.156Z"
   },
+  "oxfmt": {
+   "name": "oxfmt",
+   "version": "0.80.0",
+   "description": "Formatter for the JavaScript Oxidation Compiler",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 41,
+   "totalBytes": 9721355,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:24.073Z"
+  },
+  "oxlint": {
+   "name": "oxlint",
+   "version": "1.95.0",
+   "description": "Linter for the JavaScript Oxidation Compiler",
+   "weeklyDownloads": 49764745,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 18,
+   "totalBytes": 2461446,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:13.914Z"
+  },
   "password-prompt": {
    "name": "password-prompt",
    "version": "1.1.3",
@@ -18922,6 +19834,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T03:17:19.083Z"
+  },
+  "pdf-lib": {
+   "name": "pdf-lib",
+   "version": "1.17.1",
+   "description": "Create and modify PDF files with JavaScript",
+   "weeklyDownloads": 32013265,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 1542,
+   "totalBytes": 19461112,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (560 files)",
+     "severity": "medium",
+     "file": "cjs/index.d.ts.map",
+     "occurrences": 560,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:17.231Z"
   },
   "peopledatalabs": {
    "name": "peopledatalabs",
@@ -19287,6 +20227,25 @@
    ],
    "withheld": 2,
    "scannedAt": "2026-11-18T03:17:31.553Z"
+  },
+  "pvtsutils": {
+   "name": "pvtsutils",
+   "version": "1.3.6",
+   "description": "pvtsutils is a set of common utility functions used in various Peculiar Ventures TypeScript based projects.",
+   "weeklyDownloads": 34921810,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 6,
+   "totalBytes": 40763,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:21.350Z"
   },
   "pxpipe-proxy": {
    "name": "pxpipe-proxy",
@@ -20000,6 +20959,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T03:17:12.484Z"
   },
+  "svg-pathdata": {
+   "name": "svg-pathdata",
+   "version": "9.0.0",
+   "description": "Manipulate SVG path data (path[d] attribute content) simply and efficiently.",
+   "weeklyDownloads": null,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 176,
+   "totalBytes": 686330,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (43 files)",
+     "severity": "medium",
+     "file": "dist/tests/arc.test.js.map",
+     "occurrences": 43,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:23.485Z"
+  },
   "task-master-ai": {
    "name": "task-master-ai",
    "version": "0.43.1",
@@ -20386,6 +21373,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:11.697Z"
   },
+  "ts-algebra": {
+   "name": "ts-algebra",
+   "version": "2.0.0",
+   "description": "Types on steroids 💊",
+   "weeklyDownloads": 58883903,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 104,
+   "totalBytes": 101154,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:16.817Z"
+  },
   "ts-dedent": {
    "name": "ts-dedent",
    "version": "2.3.0",
@@ -20421,6 +21427,44 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:19.880Z"
+  },
+  "ts-interface-checker": {
+   "name": "ts-interface-checker",
+   "version": "1.0.2",
+   "description": "Runtime library to validate data against TypeScript interfaces",
+   "weeklyDownloads": 54629194,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 12,
+   "totalBytes": 83294,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:17.369Z"
+  },
+  "ts-jest": {
+   "name": "ts-jest",
+   "version": "29.4.15",
+   "description": "A Jest transformer with source map support that lets you use Jest to test projects written in TypeScript",
+   "weeklyDownloads": 32112367,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 100,
+   "totalBytes": 329872,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:23.255Z"
   },
   "ts-morph": {
    "name": "ts-morph",
@@ -20468,6 +21512,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:16.873Z"
+  },
+  "tsutils": {
+   "name": "tsutils",
+   "version": "3.21.0",
+   "description": "utilities for working with typescript's AST",
+   "weeklyDownloads": null,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 79,
+   "totalBytes": 382326,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (25 files)",
+     "severity": "medium",
+     "file": "util/control-flow.js.map",
+     "occurrences": 25,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:23.605Z"
   },
   "tsx": {
    "name": "tsx",
@@ -20682,6 +21754,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-27T03:17:22.512Z"
   },
+  "valibot": {
+   "name": "valibot",
+   "version": "1.5.0",
+   "description": "The modular and type safe schema library for validating structural data",
+   "weeklyDownloads": 33017032,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 9,
+   "totalBytes": 1865457,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:22.884Z"
+  },
   "vectra": {
    "name": "vectra",
    "version": "0.15.0",
@@ -20753,6 +21844,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:24.284Z"
+  },
+  "verkit": {
+   "name": "verkit",
+   "version": "0.5.0",
+   "description": "Fast, zero-dependency SemVer for ESM and TypeScript, with functional, tree-shakeable APIs.",
+   "weeklyDownloads": 37335449,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 21,
+   "totalBytes": 78664,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-29T03:17:22.027Z"
   },
   "wait-on": {
    "name": "wait-on",

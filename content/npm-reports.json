@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T03:17:24.073Z",
+ "generatedAt": "2026-11-30T03:17:23.920Z",
  "reports": {
   "@0xinsider/sdk": {
    "name": "@0xinsider/sdk",
@@ -3015,6 +3015,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-26T03:17:24.220Z"
   },
+  "@better-auth/prisma-adapter": {
+   "name": "@better-auth/prisma-adapter",
+   "version": "1.7.29",
+   "description": "Prisma adapter for Better Auth",
+   "weeklyDownloads": 18189550,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 5,
+   "totalBytes": 23936,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:13.709Z"
+  },
   "@better-auth/utils": {
    "name": "@better-auth/utils",
    "version": "0.5.1",
@@ -3071,6 +3090,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-26T03:17:29.447Z"
+  },
+  "@borewit/text-codec": {
+   "name": "@borewit/text-codec",
+   "version": "0.2.3",
+   "description": "Text Decoder",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 5,
+   "totalBytes": 16527,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.202Z"
   },
   "@brave/brave-search-mcp-server": {
    "name": "@brave/brave-search-mcp-server",
@@ -4654,6 +4692,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:41.547Z"
   },
+  "@edsdk/n1ed-react": {
+   "name": "@edsdk/n1ed-react",
+   "version": "2.0.0",
+   "description": "N1ED editor as a React component",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 11,
+   "totalBytes": 26119,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.713Z"
+  },
   "@effect/ai-anthropic": {
    "name": "@effect/ai-anthropic",
    "version": "4.1.5",
@@ -4875,6 +4932,44 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:21.822Z"
+  },
+  "@flmngr/flmngr-react": {
+   "name": "@flmngr/flmngr-react",
+   "version": "2.0.13",
+   "description": "Flmngr file manager UI component for React",
+   "weeklyDownloads": 62672570,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 11,
+   "totalBytes": 64403,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:18.491Z"
+  },
+  "@floating-ui/react-dom": {
+   "name": "@floating-ui/react-dom",
+   "version": "2.1.9",
+   "description": "Floating UI for React DOM",
+   "weeklyDownloads": 113381496,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 9,
+   "totalBytes": 63904,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:15.546Z"
   },
   "@framers/agentos": {
    "name": "@framers/agentos",
@@ -8527,6 +8622,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:38.763Z"
   },
+  "@next/env": {
+   "name": "@next/env",
+   "version": "16.4.6",
+   "description": "Next.js dotenv file loading",
+   "weeklyDownloads": 90296725,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 4,
+   "totalBytes": 11895,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:16.156Z"
+  },
   "@ngtools/webpack": {
    "name": "@ngtools/webpack",
    "version": "22.3.0",
@@ -9877,6 +9991,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:19.534Z"
   },
+  "@oxfmt/binding-linux-x64-gnu": {
+   "name": "@oxfmt/binding-linux-x64-gnu",
+   "version": "0.80.0",
+   "description": "Formatter for the JavaScript Oxidation Compiler",
+   "weeklyDownloads": 24046718,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 3,
+   "totalBytes": 9785662,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:12.485Z"
+  },
   "@oxlint/binding-linux-x64-gnu": {
    "name": "@oxlint/binding-linux-x64-gnu",
    "version": "1.95.0",
@@ -10368,6 +10501,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-26T03:17:23.806Z"
+  },
+  "@reduxjs/toolkit": {
+   "name": "@reduxjs/toolkit",
+   "version": "2.16.0",
+   "description": "The official, opinionated, batteries-included toolset for efficient Redux development",
+   "weeklyDownloads": 47718004,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 179,
+   "totalBytes": 7320679,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (20 files)",
+     "severity": "high",
+     "file": "dist/react/redux-toolkit-react.browser.mjs.map",
+     "occurrences": 20,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.018Z"
   },
   "@remnic/import-claude": {
    "name": "@remnic/import-claude",
@@ -12165,6 +12326,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:13.068Z"
   },
+  "@tanstack/react-router": {
+   "name": "@tanstack/react-router",
+   "version": "1.170.46",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": 27728658,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 359,
+   "totalBytes": 1073323,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (90 files)",
+     "severity": "high",
+     "file": "dist/cjs/Asset.cjs.map",
+     "occurrences": 90,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:12.959Z"
+  },
   "@tanstack/react-store": {
    "name": "@tanstack/react-store",
    "version": "0.11.4",
@@ -12192,6 +12381,89 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:14.977Z"
+  },
+  "@tanstack/react-table": {
+   "name": "@tanstack/react-table",
+   "version": "9.3.1",
+   "description": "Headless UI for building powerful tables & datagrids for React.",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 34,
+   "totalBytes": 122555,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.920Z"
+  },
+  "@tanstack/react-virtual": {
+   "name": "@tanstack/react-virtual",
+   "version": "3.14.29",
+   "description": "Headless UI for virtualizing scrollable elements in React",
+   "weeklyDownloads": null,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 9,
+   "totalBytes": 65103,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/cjs/index.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/esm/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.279Z"
+  },
+  "@tanstack/router-core": {
+   "name": "@tanstack/router-core",
+   "version": "1.171.39",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": 28777733,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 460,
+   "totalBytes": 3076623,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (108 files)",
+     "severity": "high",
+     "file": "dist/cjs/await-signal.cjs.map",
+     "occurrences": 108,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:13.533Z"
   },
   "@tanstack/router-plugin": {
    "name": "@tanstack/router-plugin",
@@ -12248,6 +12520,53 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:14.748Z"
+  },
+  "@tanstack/table-core": {
+   "name": "@tanstack/table-core",
+   "version": "9.3.1",
+   "description": "Headless UI for building powerful tables & datagrids for TS/JS.",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 244,
+   "totalBytes": 1012009,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.812Z"
+  },
+  "@tanstack/virtual-core": {
+   "name": "@tanstack/virtual-core",
+   "version": "3.19.14",
+   "description": "Headless UI for virtualizing scrollable elements in TS/JS + Frameworks",
+   "weeklyDownloads": null,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 37,
+   "totalBytes": 719022,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (10 files)",
+     "severity": "high",
+     "file": "dist/cjs/index.cjs.map",
+     "occurrences": 10,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.107Z"
   },
   "@tanstack/virtual-file-routes": {
    "name": "@tanstack/virtual-file-routes",
@@ -12388,6 +12707,53 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:09.665Z"
+  },
+  "@testing-library/react": {
+   "name": "@testing-library/react",
+   "version": "16.3.3",
+   "description": "Simple and complete React DOM testing utilities that encourage good testing practices.",
+   "weeklyDownloads": 92595556,
+   "grade": "B",
+   "score": 76,
+   "fileCount": 25,
+   "totalBytes": 339581,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (4 files)",
+     "severity": "high",
+     "file": "dist/@testing-library/react.pure.umd.js.map",
+     "occurrences": 4,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:16.754Z"
+  },
+  "@testing-library/user-event": {
+   "name": "@testing-library/user-event",
+   "version": "14.6.13",
+   "description": "Fire events the same way the user does",
+   "weeklyDownloads": 86162752,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 308,
+   "totalBytes": 440178,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:17.090Z"
   },
   "@the-next-ai/ai-gateway": {
    "name": "@the-next-ai/ai-gateway",
@@ -13755,6 +14121,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-22T03:17:08.493Z"
+  },
+  "@vitejs/plugin-react": {
+   "name": "@vitejs/plugin-react",
+   "version": "6.3.0",
+   "description": "The default Vite plugin for React projects",
+   "weeklyDownloads": 131425503,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 10,
+   "totalBytes": 47551,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:15.037Z"
   },
   "@vscode/sandbox-runtime": {
    "name": "@vscode/sandbox-runtime",
@@ -15484,6 +15869,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:14.361Z"
   },
+  "classnames": {
+   "name": "classnames",
+   "version": "2.5.1",
+   "description": "A simple utility for conditionally joining classNames together",
+   "weeklyDownloads": 45660204,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 10,
+   "totalBytes": 23581,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:22.562Z"
+  },
   "claude-code": {
    "name": "claude-code",
    "version": "1.0.0",
@@ -15801,6 +16205,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-22T03:17:09.027Z"
+  },
+  "client-only": {
+   "name": "client-only",
+   "version": "0.0.1",
+   "description": "This is a marker package to indicate that a module can only be used in Client Components.",
+   "weeklyDownloads": 86156440,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 3,
+   "totalBytes": 611,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:17.491Z"
   },
   "cline": {
    "name": "cline",
@@ -16193,6 +16616,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:22.293Z"
+  },
+  "cross-fetch": {
+   "name": "cross-fetch",
+   "version": "4.1.0",
+   "description": "Universal WHATWG Fetch API for Node, Browsers and React Native",
+   "weeklyDownloads": 47909602,
+   "grade": "B",
+   "score": 85,
+   "fileCount": 13,
+   "totalBytes": 93252,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/cross-fetch.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:22.190Z"
   },
   "csstype": {
    "name": "csstype",
@@ -16835,6 +17286,53 @@
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:15.758Z"
   },
+  "eslint-plugin-react": {
+   "name": "eslint-plugin-react",
+   "version": "7.37.5",
+   "description": "React specific linting rules for ESLint",
+   "weeklyDownloads": 74938478,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 406,
+   "totalBytes": 937569,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (133 files)",
+     "severity": "medium",
+     "file": "lib/util/annotations.d.ts.map",
+     "occurrences": 133,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:18.909Z"
+  },
+  "eslint-plugin-react-hooks": {
+   "name": "eslint-plugin-react-hooks",
+   "version": "7.1.1",
+   "description": "ESLint rules for React Hooks",
+   "weeklyDownloads": 110275967,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 8,
+   "totalBytes": 4095735,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:15.382Z"
+  },
   "eve": {
    "name": "eve",
    "version": "1.5.0",
@@ -17298,6 +17796,42 @@
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:19.712Z"
   },
+  "framer-motion": {
+   "name": "framer-motion",
+   "version": "14.14.0",
+   "description": "A simple and powerful JavaScript animation library",
+   "weeklyDownloads": 67884280,
+   "grade": "C",
+   "score": 58,
+   "fileCount": 403,
+   "totalBytes": 8509787,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (178 files)",
+     "severity": "high",
+     "file": "dist/es/animation/animators/waapi/animate-elements.mjs.map",
+     "occurrences": 178,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (10 files)",
+     "severity": "medium",
+     "file": "dist/es/animate-view.mjs.map",
+     "occurrences": 10,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:19.380Z"
+  },
   "get-tsconfig": {
    "name": "get-tsconfig",
    "version": "4.14.3",
@@ -17447,6 +17981,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:04.607Z"
   },
+  "hast-util-to-jsx-runtime": {
+   "name": "hast-util-to-jsx-runtime",
+   "version": "2.3.7",
+   "description": "hast utility to transform to preact, react, solid, svelte, vue, etc",
+   "weeklyDownloads": 60637360,
+   "grade": "A",
+   "score": 94,
+   "fileCount": 10,
+   "totalBytes": 57045,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "lib/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:19.702Z"
+  },
   "headroom-ai": {
    "name": "headroom-ai",
    "version": "0.45.0",
@@ -17521,6 +18083,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-23T03:17:20.076Z"
+  },
+  "hoist-non-react-statics": {
+   "name": "hoist-non-react-statics",
+   "version": "3.3.2",
+   "description": "Copies non-react specific statics from a child component to a parent component",
+   "weeklyDownloads": 49073968,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 8,
+   "totalBytes": 38855,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:21.874Z"
   },
   "hostinger-api-mcp": {
    "name": "hostinger-api-mcp",
@@ -18256,6 +18837,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:12.374Z"
+  },
+  "kysely": {
+   "name": "kysely",
+   "version": "0.29.9",
+   "description": "Type safe SQL query builder",
+   "weeklyDownloads": 29973741,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 612,
+   "totalBytes": 1751101,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:12.666Z"
   },
   "langchain": {
    "name": "langchain",
@@ -20003,6 +20603,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:04.924Z"
   },
+  "postcss-js": {
+   "name": "postcss-js",
+   "version": "5.1.1",
+   "description": "PostCSS for CSS-in-JS and styles in JS objects",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 17,
+   "totalBytes": 12491,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:23.146Z"
+  },
   "postman-cli": {
    "name": "postman-cli",
    "version": "1.91.0",
@@ -20096,6 +20715,34 @@
    "withheld": 3,
    "scannedAt": "2026-11-19T03:17:14.967Z"
   },
+  "preact": {
+   "name": "preact",
+   "version": "11.2.0",
+   "description": "Fast 4kb React-compatible Virtual DOM library.",
+   "weeklyDownloads": 56264038,
+   "grade": "C",
+   "score": 72,
+   "fileCount": 91,
+   "totalBytes": 623595,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (7 files)",
+     "severity": "high",
+     "file": "compat/dist/compat.mjs.map",
+     "occurrences": 7,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:21.259Z"
+  },
   "prisma": {
    "name": "prisma",
    "version": "8.0.0-rc.34",
@@ -20171,6 +20818,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:04.333Z"
+  },
+  "prop-types": {
+   "name": "prop-types",
+   "version": "15.8.1",
+   "description": "Runtime type checking for React props and similar objects.",
+   "weeklyDownloads": 122544755,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 12,
+   "totalBytes": 94537,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:15.724Z"
   },
   "protobufjs": {
    "name": "protobufjs",
@@ -20313,6 +20979,44 @@
    "withheld": 0,
    "scannedAt": "2026-11-27T03:17:24.376Z"
   },
+  "react": {
+   "name": "react",
+   "version": "19.3.1",
+   "description": "React is a JavaScript library for building user interfaces.",
+   "weeklyDownloads": 252877364,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 27,
+   "totalBytes": 178663,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:14.860Z"
+  },
+  "react-dom": {
+   "name": "react-dom",
+   "version": "19.3.1",
+   "description": "React package for working with the DOM.",
+   "weeklyDownloads": 238756890,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 43,
+   "totalBytes": 8067632,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:14.655Z"
+  },
   "react-hook-form": {
    "name": "react-hook-form",
    "version": "7.92.0",
@@ -20349,6 +21053,184 @@
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:19.838Z"
   },
+  "react-is": {
+   "name": "react-is",
+   "version": "19.3.1",
+   "description": "Brand checking of React Elements.",
+   "weeklyDownloads": 454664872,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 6,
+   "totalBytes": 13616,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:14.073Z"
+  },
+  "react-markdown": {
+   "name": "react-markdown",
+   "version": "10.1.0",
+   "description": "React component to render markdown",
+   "weeklyDownloads": 55657104,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 9,
+   "totalBytes": 52637,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 2,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "lib/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:21.725Z"
+  },
+  "react-redux": {
+   "name": "react-redux",
+   "version": "9.3.1",
+   "description": "Official React bindings for Redux",
+   "weeklyDownloads": 58733530,
+   "grade": "C",
+   "score": 73,
+   "fileCount": 47,
+   "totalBytes": 873916,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (6 files)",
+     "severity": "high",
+     "file": "dist/react-redux.browser.mjs.map",
+     "occurrences": 6,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:20.049Z"
+  },
+  "react-refresh": {
+   "name": "react-refresh",
+   "version": "0.19.0",
+   "description": "React is a JavaScript library for building user interfaces.",
+   "weeklyDownloads": 100986870,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 9,
+   "totalBytes": 58850,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:15.917Z"
+  },
+  "react-router": {
+   "name": "react-router",
+   "version": "8.5.3",
+   "description": "Declarative routing for React",
+   "weeklyDownloads": 75177843,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 346,
+   "totalBytes": 3045604,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:18.728Z"
+  },
+  "react-router-dom": {
+   "name": "react-router-dom",
+   "version": "7.18.7",
+   "description": "Declarative routing for React web applications",
+   "weeklyDownloads": 54827130,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 7,
+   "totalBytes": 5398,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:20.493Z"
+  },
+  "react-style-singleton": {
+   "name": "react-style-singleton",
+   "version": "2.2.3",
+   "description": "Just create a single stylesheet...",
+   "weeklyDownloads": 83909923,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 28,
+   "totalBytes": 19433,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:17.812Z"
+  },
+  "react-transition-group": {
+   "name": "react-transition-group",
+   "version": "4.4.5",
+   "description": "A react component toolset for managing animations",
+   "weeklyDownloads": 48980388,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 36,
+   "totalBytes": 244028,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:20.913Z"
+  },
   "realtime-avatar": {
    "name": "realtime-avatar",
    "version": "0.40.0",
@@ -20368,6 +21250,34 @@
    "withheld": 3,
    "scannedAt": "2026-11-18T03:17:21.585Z"
   },
+  "recharts": {
+   "name": "recharts",
+   "version": "3.11.3",
+   "description": "React charts",
+   "weeklyDownloads": 63363215,
+   "grade": "A",
+   "score": 94,
+   "fileCount": 923,
+   "totalBytes": 8951517,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "umd/Recharts.js.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:20.303Z"
+  },
   "repomix": {
    "name": "repomix",
    "version": "1.19.0",
@@ -20386,6 +21296,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-26T03:17:14.278Z"
+  },
+  "reselect": {
+   "name": "reselect",
+   "version": "5.3.0",
+   "description": "Selectors for Redux.",
+   "weeklyDownloads": 87085384,
+   "grade": "B",
+   "score": 75,
+   "fileCount": 28,
+   "totalBytes": 664830,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (5 files)",
+     "severity": "high",
+     "file": "dist/reselect.browser.mjs.map",
+     "occurrences": 5,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:16.569Z"
   },
   "restore-cursor": {
    "name": "restore-cursor",
@@ -20620,6 +21558,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:16.738Z"
   },
+  "scheduler": {
+   "name": "scheduler",
+   "version": "0.28.0",
+   "description": "Cooperative scheduler for the browser environment.",
+   "weeklyDownloads": 262917225,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 15,
+   "totalBytes": 82659,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:14.303Z"
+  },
   "scrapercity": {
    "name": "scrapercity",
    "version": "1.0.42",
@@ -20827,6 +21784,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:07.514Z"
+  },
+  "sonner": {
+   "name": "sonner",
+   "version": "2.0.8",
+   "description": "An opinionated toast component for React.",
+   "weeklyDownloads": 54941085,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 8,
+   "totalBytes": 174012,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:20.827Z"
   },
   "standardwebhooks": {
    "name": "standardwebhooks",
@@ -21697,6 +22673,42 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:05.374Z"
   },
+  "upath": {
+   "name": "upath",
+   "version": "3.0.8",
+   "description": "A drop-in replacement / proxy to Node.js path, replacing \\\\ with / for all results & adding file extension functions.",
+   "weeklyDownloads": 26563418,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 10,
+   "totalBytes": 67073,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:13.786Z"
+  },
   "update-notifier": {
    "name": "update-notifier",
    "version": "7.3.1",
@@ -21734,6 +22746,44 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:32.529Z"
+  },
+  "use-callback-ref": {
+   "name": "use-callback-ref",
+   "version": "1.3.3",
+   "description": "The same useRef, but with callback",
+   "weeklyDownloads": 85148292,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 63,
+   "totalBytes": 51813,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:16.903Z"
+  },
+  "use-sidecar": {
+   "name": "use-sidecar",
+   "version": "1.1.3",
+   "description": "Sidecar code splitting utils",
+   "weeklyDownloads": 85079581,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 57,
+   "totalBytes": 49637,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:17.426Z"
   },
   "use-webmcp-tool": {
    "name": "use-webmcp-tool",
@@ -22243,6 +23293,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:12.080Z"
+  },
+  "zustand": {
+   "name": "zustand",
+   "version": "5.1.0",
+   "description": "🐻 Bear necessities for state management in React",
+   "weeklyDownloads": 88486404,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 52,
+   "totalBytes": 111698,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-11-30T03:17:16.229Z"
   }
  }
 }

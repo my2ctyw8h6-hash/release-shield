@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T03:17:26.595Z",
+ "generatedAt": "2026-12-02T03:17:28.034Z",
  "reports": {
   "@0xinsider/sdk": {
    "name": "@0xinsider/sdk",
@@ -834,6 +834,42 @@
    "withheld": 0,
    "scannedAt": "2026-11-20T03:17:25.418Z"
   },
+  "@ai-sdk/code-mode": {
+   "name": "@ai-sdk/code-mode",
+   "version": "1.0.144",
+   "description": "QuickJS-backed code mode tool for AI SDK",
+   "weeklyDownloads": 236413,
+   "grade": "C",
+   "score": 64,
+   "fileCount": 46,
+   "totalBytes": 267639,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (12 files)",
+     "severity": "high",
+     "file": "dist/approval-continuation.js.map",
+     "occurrences": 12,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:12.465Z"
+  },
   "@ai-sdk/cohere": {
    "name": "@ai-sdk/cohere",
    "version": "4.0.86",
@@ -869,6 +905,42 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:23.728Z"
+  },
+  "@ai-sdk/deepgram": {
+   "name": "@ai-sdk/deepgram",
+   "version": "3.1.60",
+   "description": "The **[Deepgram provider](https://ai-sdk.dev/providers/ai-sdk-providers/deepgram)** for the [AI SDK](https://ai-sdk.dev/docs) contains transcription model support for the Deepgram transcription API an",
+   "weeklyDownloads": 435907,
+   "grade": "B",
+   "score": 79,
+   "fileCount": 30,
+   "totalBytes": 467093,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:11.473Z"
   },
   "@ai-sdk/deepinfra": {
    "name": "@ai-sdk/deepinfra",
@@ -1634,6 +1706,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-20T03:17:14.394Z"
   },
+  "@ai-sdk/svelte": {
+   "name": "@ai-sdk/svelte",
+   "version": "5.0.187",
+   "description": "[Svelte](https://svelte.dev/) UI components for the [AI SDK](https://ai-sdk.dev/docs):",
+   "weeklyDownloads": 313072,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 48,
+   "totalBytes": 154627,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (11 files)",
+     "severity": "medium",
+     "file": "dist/chat.svelte.d.ts.map",
+     "occurrences": 11,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:12.053Z"
+  },
   "@ai-sdk/togetherai": {
    "name": "@ai-sdk/togetherai",
    "version": "3.0.96",
@@ -2179,6 +2279,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:29.480Z"
+  },
+  "@antv/mcp-server-chart": {
+   "name": "@antv/mcp-server-chart",
+   "version": "0.9.10",
+   "description": "A Model Context Protocol server for generating charts using AntV. This is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various types of charts thr",
+   "weeklyDownloads": 3058,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 89,
+   "totalBytes": 162603,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:21.473Z"
   },
   "@apptus/esales-api": {
    "name": "@apptus/esales-api",
@@ -2754,6 +2873,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:21.710Z"
   },
+  "@azure/logger": {
+   "name": "@azure/logger",
+   "version": "1.4.0",
+   "description": "Microsoft Azure SDK for JavaScript - Logger",
+   "weeklyDownloads": 27582733,
+   "grade": "B",
+   "score": 76,
+   "fileCount": 20,
+   "totalBytes": 40569,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (4 files)",
+     "severity": "high",
+     "file": "dist/browser/index.js.map",
+     "occurrences": 4,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:25.906Z"
+  },
   "@azure/mcp": {
    "name": "@azure/mcp",
    "version": "4.0.0-beta.10",
@@ -2844,6 +2991,42 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-23T03:17:13.311Z"
+  },
+  "@azure/storage-blob": {
+   "name": "@azure/storage-blob",
+   "version": "12.34.0",
+   "description": "Microsoft Azure Storage SDK for JavaScript - Blob",
+   "weeklyDownloads": 14679962,
+   "grade": "C",
+   "score": 58,
+   "fileCount": 1112,
+   "totalBytes": 15824564,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (276 files)",
+     "severity": "high",
+     "file": "dist/browser/sas/AccountSASPermissions.js.map",
+     "occurrences": 276,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (276 files)",
+     "severity": "medium",
+     "file": "dist/browser/sas/AccountSASPermissions.d.ts.map",
+     "occurrences": 276,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:25.773Z"
   },
   "@babel/plugin-syntax-typescript": {
    "name": "@babel/plugin-syntax-typescript",
@@ -2976,6 +3159,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:45:31.271Z"
+  },
+  "@bastani/atomic-ai": {
+   "name": "@bastani/atomic-ai",
+   "version": "0.10.26",
+   "description": "Atomic's unified LLM API: providers, models, auth, streaming, tools, images and classification",
+   "weeklyDownloads": 16914,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 1230,
+   "totalBytes": 17049235,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (316 files)",
+     "severity": "high",
+     "file": "dist/_lazy-e11f842f.js.map",
+     "occurrences": 316,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:16.881Z"
   },
   "@bastani/pi-ai": {
    "name": "@bastani/pi-ai",
@@ -3474,6 +3685,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:30.816Z"
   },
+  "@centralinc/browseragent": {
+   "name": "@centralinc/browseragent",
+   "version": "1.9.6",
+   "description": "Browser automation agent using Computer Use with Playwright",
+   "weeklyDownloads": 8322,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 7,
+   "totalBytes": 225936,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:18.771Z"
+  },
   "@clack/core": {
    "name": "@clack/core",
    "version": "1.6.0",
@@ -3568,6 +3798,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:33.514Z"
   },
+  "@claude-flow/shared": {
+   "name": "@claude-flow/shared",
+   "version": "3.0.11",
+   "description": "Shared types, event bus, config schemas and validators, MCP transport helpers and resilience utilities used by the Ruflo (claude-flow) V3 packages.",
+   "weeklyDownloads": 81574,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 306,
+   "totalBytes": 1330407,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (152 files)",
+     "severity": "medium",
+     "file": "dist/core/interfaces/agent.interface.d.ts.map",
+     "occurrences": 152,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:22.504Z"
+  },
   "@clerk/express": {
    "name": "@clerk/express",
    "version": "2.1.91",
@@ -3650,6 +3908,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-26T03:17:12.911Z"
+  },
+  "@cloudbase/cloudbase-mcp": {
+   "name": "@cloudbase/cloudbase-mcp",
+   "version": "2.37.9",
+   "description": "CloudBase MCP Server — operate Tencent CloudBase (database, auth, functions, storage, hosting) from AI coding tools via the Model Context Protocol. Part of CloudBase AI Toolkit.",
+   "weeklyDownloads": 8584,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 10,
+   "totalBytes": 14080797,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:24.008Z"
   },
   "@cloudcli-ai/cloudcli": {
    "name": "@cloudcli-ai/cloudcli",
@@ -4160,6 +4437,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:16.096Z"
   },
+  "@copilotkit/channels-slack": {
+   "name": "@copilotkit/channels-slack",
+   "version": "0.13.0",
+   "description": "Slack platform adapter for CopilotKit JSX channels (@copilotkit/channels).",
+   "weeklyDownloads": 462792,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 198,
+   "totalBytes": 762603,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (65 files)",
+     "severity": "medium",
+     "file": "dist/__tests__/action-scope.test.d.ts.map",
+     "occurrences": 65,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:10.786Z"
+  },
   "@copilotkit/channels-ui": {
    "name": "@copilotkit/channels-ui",
    "version": "0.13.0",
@@ -4355,6 +4660,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:30.751Z"
+  },
+  "@cotal-ai/core": {
+   "name": "@cotal-ai/core",
+   "version": "0.192.0",
+   "description": "The Cotal protocol: endpoint, subjects, message types, the NATS client layer, and the extension contracts.",
+   "weeklyDownloads": 30078,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 947,
+   "totalBytes": 8393933,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (472 files)",
+     "severity": "medium",
+     "file": "dist/account-claims.d.ts.map",
+     "occurrences": 472,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:21.144Z"
   },
   "@daytona/sdk": {
    "name": "@daytona/sdk",
@@ -4982,6 +5315,25 @@
    "withheld": 0,
    "scannedAt": "2026-12-01T03:17:24.612Z"
   },
+  "@envelop/core": {
+   "name": "@envelop/core",
+   "version": "6.0.1",
+   "description": "This is the core package for Envelop. You can find a complete documentation here: https://github.com/graphql-hive/envelop",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 64,
+   "totalBytes": 102562,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:27.079Z"
+  },
   "@envsync-cloud/envsync-ts-sdk": {
    "name": "@envsync-cloud/envsync-ts-sdk",
    "version": "0.26.0",
@@ -5157,6 +5509,34 @@
    "withheld": 0,
    "scannedAt": "2026-12-01T03:17:24.245Z"
   },
+  "@expo/config-types": {
+   "name": "@expo/config-types",
+   "version": "58.0.3",
+   "description": "Types for the Expo config object app.config.ts",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 94,
+   "fileCount": 6,
+   "totalBytes": 46014,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "build/ExpoConfig.js.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:27.277Z"
+  },
   "@fal-ai/client": {
    "name": "@fal-ai/client",
    "version": "1.11.0",
@@ -5228,6 +5608,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:30.273Z"
+  },
+  "@ffflorian/api-client": {
+   "name": "@ffflorian/api-client",
+   "version": "2.7.1",
+   "description": "A simple API client using fetch",
+   "weeklyDownloads": 1690,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 9,
+   "totalBytes": 44610,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:09.304Z"
   },
   "@fission-ai/openspec": {
    "name": "@fission-ai/openspec",
@@ -5304,6 +5703,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-30T03:17:15.546Z"
+  },
+  "@foldkit/devtools-mcp": {
+   "name": "@foldkit/devtools-mcp",
+   "version": "0.26.0",
+   "description": "MCP server exposing Foldkit DevTools to AI agents (Claude Code, Cursor, etc.)",
+   "weeklyDownloads": 21687,
+   "grade": "B",
+   "score": 89,
+   "fileCount": 24,
+   "totalBytes": 1762885,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (7 files)",
+     "severity": "medium",
+     "file": "dist/install.d.ts.map",
+     "occurrences": 7,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:23.678Z"
   },
   "@framers/agentos": {
    "name": "@framers/agentos",
@@ -5517,6 +5944,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-27T03:17:36.408Z"
+  },
+  "@google-cloud/gcloud-mcp": {
+   "name": "@google-cloud/gcloud-mcp",
+   "version": "0.5.3",
+   "description": "Model Context Protocol (MCP) Server for interacting with GCP APIs",
+   "weeklyDownloads": 21351,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 4,
+   "totalBytes": 1296263,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:21.764Z"
   },
   "@google-cloud/observability-mcp": {
    "name": "@google-cloud/observability-mcp",
@@ -8981,6 +9427,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:48:15.750Z"
   },
+  "@nestjs/core": {
+   "name": "@nestjs/core",
+   "version": "12.6.3",
+   "description": "The core of NestJS, a TypeScript framework for Node.js backends: modules, dependency injection and the request pipeline, on Express, Fastify or node:http.",
+   "weeklyDownloads": 23357511,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 426,
+   "totalBytes": 919810,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:26.917Z"
+  },
   "@nestjs/http-client": {
    "name": "@nestjs/http-client",
    "version": "0.0.3",
@@ -10454,6 +10919,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:20.575Z"
   },
+  "@oxlint/binding-linux-x64-musl": {
+   "name": "@oxlint/binding-linux-x64-musl",
+   "version": "1.96.0",
+   "description": "Linter for the JavaScript Oxidation Compiler",
+   "weeklyDownloads": 16031720,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 3,
+   "totalBytes": 16630398,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:24.994Z"
+  },
   "@oxy.so/core": {
    "name": "@oxy.so/core",
    "version": "7.55.0",
@@ -10593,6 +11077,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-27T03:17:24.006Z"
+  },
+  "@phosphorco/effect-ai-anthropic": {
+   "name": "@phosphorco/effect-ai-anthropic",
+   "version": "4.1.0-phosphorco.1795945544.g8d98c831100f",
+   "description": "An Anthropic provider integration for Effect AI SDK",
+   "weeklyDownloads": 8339,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 111,
+   "totalBytes": 5920927,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:18.075Z"
   },
   "@photon-ai/advanced-imessage": {
    "name": "@photon-ai/advanced-imessage",
@@ -12389,6 +12892,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:16.121Z"
   },
+  "@swc/core-linux-x64-musl": {
+   "name": "@swc/core-linux-x64-musl",
+   "version": "1.16.22",
+   "description": "Super-fast alternative for babel",
+   "weeklyDownloads": 24085416,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 4,
+   "totalBytes": 11913809,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:24.337Z"
+  },
   "@syncfusion/ej2-interactive-chat": {
    "name": "@syncfusion/ej2-interactive-chat",
    "version": "35.2.12",
@@ -12936,6 +13458,50 @@
    "withheld": 0,
    "scannedAt": "2026-11-30T03:17:12.959Z"
   },
+  "@tanstack/react-start-server": {
+   "name": "@tanstack/react-start-server",
+   "version": "1.167.52",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": null,
+   "grade": "C",
+   "score": 55,
+   "fileCount": 18,
+   "totalBytes": 9748,
+   "counts": {
+    "critical": 0,
+    "high": 3,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/esm/defaultRenderHandler.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/esm/defaultStreamHandler.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/esm/StartServer.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:27.162Z"
+  },
   "@tanstack/react-store": {
    "name": "@tanstack/react-store",
    "version": "0.11.4",
@@ -13102,6 +13668,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:22.671Z"
+  },
+  "@tanstack/router-utils": {
+   "name": "@tanstack/router-utils",
+   "version": "1.163.0",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": 21400658,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 43,
+   "totalBytes": 219347,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (10 files)",
+     "severity": "high",
+     "file": "dist/cjs/ast.cjs.map",
+     "occurrences": 10,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:24.577Z"
   },
   "@tanstack/store": {
    "name": "@tanstack/store",
@@ -13317,6 +13911,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:09.665Z"
+  },
+  "@temporalio/openai-agents": {
+   "name": "@temporalio/openai-agents",
+   "version": "2.0.0",
+   "description": "Temporal OpenAI Agents SDK integration package",
+   "weeklyDownloads": 17126,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 183,
+   "totalBytes": 887530,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (45 files)",
+     "severity": "medium",
+     "file": "lib/worker/activities.js.map",
+     "occurrences": 45,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:14.990Z"
   },
   "@testing-library/react": {
    "name": "@testing-library/react",
@@ -13819,6 +14441,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:45:52.882Z"
+  },
+  "@tobilu/qmd": {
+   "name": "@tobilu/qmd",
+   "version": "2.9.0",
+   "description": "Query Markup Documents - On-device hybrid search for markdown files with BM25, vector search, and LLM reranking",
+   "weeklyDownloads": 101132,
+   "grade": "A",
+   "score": 98,
+   "fileCount": 75,
+   "totalBytes": 1471002,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 1
+   },
+   "findings": [],
+   "withheld": 1,
+   "scannedAt": "2026-12-02T03:17:23.157Z"
   },
   "@tokenlens/core": {
    "name": "@tokenlens/core",
@@ -15381,6 +16022,25 @@
    "withheld": 4,
    "scannedAt": "2026-11-24T03:17:30.272Z"
   },
+  "agentic-server": {
+   "name": "agentic-server",
+   "version": "0.31.2",
+   "description": "Standalone OpenAI-compatible LLM gateway — multi-provider proxy with pluggable inference metering",
+   "weeklyDownloads": 9598,
+   "grade": "A",
+   "score": 98,
+   "fileCount": 30,
+   "totalBytes": 118374,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 1
+   },
+   "findings": [],
+   "withheld": 1,
+   "scannedAt": "2026-12-02T03:17:19.228Z"
+  },
   "agentmail": {
    "name": "agentmail",
    "version": "0.5.54",
@@ -15427,6 +16087,25 @@
    ],
    "withheld": 5,
    "scannedAt": "2026-11-20T03:17:23.629Z"
+  },
+  "agnix": {
+   "name": "agnix",
+   "version": "0.62.0",
+   "description": "Linter for AI agent configurations. Validates SKILL.md, CLAUDE.md, hooks, MCP, and more.",
+   "weeklyDownloads": 59065,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 5,
+   "totalBytes": 17867,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:19.851Z"
   },
   "agnost": {
    "name": "agnost",
@@ -16331,6 +17010,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:37.632Z"
   },
+  "brilliant-directories-mcp": {
+   "name": "brilliant-directories-mcp",
+   "version": "6.59.710",
+   "description": "Official MCP server for Brilliant Directories — manage members, posts, leads, reviews, and more.",
+   "weeklyDownloads": 6866,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 9,
+   "totalBytes": 1959336,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:17.402Z"
+  },
   "browser-use-sdk": {
    "name": "browser-use-sdk",
    "version": "3.12.1",
@@ -16673,6 +17371,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T03:17:12.629Z"
+  },
+  "cli-color": {
+   "name": "cli-color",
+   "version": "2.0.4",
+   "description": "Colors, formatting and other tools for the console",
+   "weeklyDownloads": 4306732,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 24,
+   "totalBytes": 39623,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:08.143Z"
   },
   "cli-cursor": {
    "name": "cli-cursor",
@@ -17058,6 +17775,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:30.583Z"
   },
+  "colord": {
+   "name": "colord",
+   "version": "2.14.1",
+   "description": "👑 A tiny yet powerful JavaScript library for high-performance color manipulations and conversions",
+   "weeklyDownloads": 25201517,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 90,
+   "totalBytes": 171425,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:26.210Z"
+  },
   "comark": {
    "name": "comark",
    "version": "0.9.2",
@@ -17264,6 +18000,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:22.293Z"
+  },
+  "corsair": {
+   "name": "corsair",
+   "version": "0.2.48",
+   "description": "Open-source integration layer for AI agents and apps. Managed OAuth, webhooks, and one API for 350+ integrations, with credentials that stay in your own database.",
+   "weeklyDownloads": 47297,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 48,
+   "totalBytes": 724818,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:22.726Z"
   },
   "cross-fetch": {
    "name": "cross-fetch",
@@ -19522,6 +20277,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:18.785Z"
   },
+  "keycloak-api": {
+   "name": "keycloak-api",
+   "version": "3.8.2",
+   "description": "Unofficial typed TypeScript client for the Keycloak Admin and Account REST APIs, generated from their OpenAPI specs",
+   "weeklyDownloads": 596,
+   "grade": "B",
+   "score": 89,
+   "fileCount": 76,
+   "totalBytes": 25298901,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (6 files)",
+     "severity": "medium",
+     "file": "dist/fetcher-n60mjf4q.d.ts.map",
+     "occurrences": 6,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:10.303Z"
+  },
   "kleur": {
    "name": "kleur",
    "version": "4.1.5",
@@ -20286,6 +21069,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:40.427Z"
   },
+  "mcp-use": {
+   "name": "mcp-use",
+   "version": "2.12.10",
+   "description": "MCP framework and CLI built on the official v2 SDK",
+   "weeklyDownloads": 45988,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 163,
+   "totalBytes": 1733592,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:20.425Z"
+  },
   "mcporter": {
    "name": "mcporter",
    "version": "0.17.1",
@@ -20612,6 +21414,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-27T03:17:24.809Z"
+  },
+  "n8n-nodes-mcp-client": {
+   "name": "n8n-nodes-mcp-client",
+   "version": "0.2.12",
+   "description": "4Runr's custom MCP Client node for n8n — connects to a self-hosted MCP server via SSE and streams tool definitions to n8n AI Agents.",
+   "weeklyDownloads": 62994,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 8,
+   "totalBytes": 1032973,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:20.190Z"
   },
   "n8n-nodes-palatine-speech": {
    "name": "n8n-nodes-palatine-speech",
@@ -21051,6 +21872,42 @@
    "withheld": 0,
    "scannedAt": "2026-11-23T03:17:19.185Z"
   },
+  "openapi-fetch": {
+   "name": "openapi-fetch",
+   "version": "0.17.0",
+   "description": "Fast, type-safe fetch client for your OpenAPI schema. Only 6 kb (min). Works with React, Vue, Svelte, or vanilla JS.",
+   "weeklyDownloads": 17054550,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 14,
+   "totalBytes": 228795,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.mjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:26.020Z"
+  },
   "openapi-shape": {
    "name": "openapi-shape",
    "version": "0.23.0",
@@ -21125,6 +21982,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:26.126Z"
+  },
+  "openapi3-ts": {
+   "name": "openapi3-ts",
+   "version": "4.6.2",
+   "description": "TS Model & utils for OpenAPI 3.x specification.",
+   "weeklyDownloads": 16389559,
+   "grade": "C",
+   "score": 71,
+   "fileCount": 44,
+   "totalBytes": 263703,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (8 files)",
+     "severity": "high",
+     "file": "dist/oas30-Cd5n4R-E.js.map",
+     "occurrences": 8,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:24.658Z"
   },
   "openskills": {
    "name": "openskills",
@@ -21201,6 +22086,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:04.145Z"
+  },
+  "ox": {
+   "name": "ox",
+   "version": "1.9.1",
+   "description": "Ethereum Standard Library",
+   "weeklyDownloads": 14433495,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 2071,
+   "totalBytes": 18963584,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (646 files)",
+     "severity": "medium",
+     "file": "dist/core/Abi.d.ts.map",
+     "occurrences": 646,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:26.659Z"
   },
   "oxc-parser": {
    "name": "oxc-parser",
@@ -22052,6 +22965,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-30T03:17:21.725Z"
   },
+  "react-native": {
+   "name": "react-native",
+   "version": "0.88.1",
+   "description": "A framework for building native apps using React",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 4532,
+   "totalBytes": 21212896,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:28.034Z"
+  },
   "react-reconciler": {
    "name": "react-reconciler",
    "version": "0.34.0",
@@ -22756,6 +23688,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:40.317Z"
   },
+  "slack-mcp-server": {
+   "name": "slack-mcp-server",
+   "version": "1.3.0",
+   "description": "Model Context Protocol (MCP) server for Slack Workspaces. This integration supports both Stdio and SSE transports, proxy settings and does not require any permissions or bots being created or approved",
+   "weeklyDownloads": 62244,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 4,
+   "totalBytes": 36689,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:19.726Z"
+  },
   "slice-ansi": {
    "name": "slice-ansi",
    "version": "10.0.1",
@@ -23038,6 +23989,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:23.485Z"
   },
+  "swr": {
+   "name": "swr",
+   "version": "2.5.1",
+   "description": "React Hooks library for remote data fetching",
+   "weeklyDownloads": null,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 64,
+   "totalBytes": 320306,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:27.217Z"
+  },
   "task-master-ai": {
    "name": "task-master-ai",
    "version": "0.43.1",
@@ -23151,6 +24121,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:11.773Z"
+  },
+  "tinfoil": {
+   "name": "tinfoil",
+   "version": "1.4.0",
+   "description": "Tinfoil secure OpenAI client wrapper",
+   "weeklyDownloads": 33858,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 99,
+   "totalBytes": 202409,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (48 files)",
+     "severity": "medium",
+     "file": "dist/ai-sdk-provider.d.ts.map",
+     "occurrences": 48,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:14.342Z"
   },
   "tinyspy": {
    "name": "tinyspy",
@@ -23639,6 +24637,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:06.399Z"
   },
+  "tsyringe": {
+   "name": "tsyringe",
+   "version": "4.10.0",
+   "description": "Lightweight dependency injection container for JavaScript/TypeScript",
+   "weeklyDownloads": 24591403,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 168,
+   "totalBytes": 148573,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:24.408Z"
+  },
   "type-fest": {
    "name": "type-fest",
    "version": "6.0.3",
@@ -23657,6 +24674,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-28T03:17:11.492Z"
+  },
+  "typebox": {
+   "name": "typebox",
+   "version": "1.4.7",
+   "description": "Json Schema Type Builder with Static Type Resolution for TypeScript",
+   "weeklyDownloads": 16841796,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 1419,
+   "totalBytes": 1572868,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:26.130Z"
   },
   "typescript-eslint": {
    "name": "typescript-eslint",
@@ -23775,6 +24811,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:05.374Z"
+  },
+  "unbash": {
+   "name": "unbash",
+   "version": "6.0.5",
+   "description": "The best bash parser in JavaScript. Fast, complete, typed.",
+   "weeklyDownloads": 29591634,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 43,
+   "totalBytes": 368950,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:24.069Z"
   },
   "upath": {
    "name": "upath",
@@ -23906,6 +24961,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-27T03:17:22.512Z"
+  },
+  "utility-types": {
+   "name": "utility-types",
+   "version": "3.11.0",
+   "description": "Utility Types Collection for TypeScript",
+   "weeklyDownloads": 14621142,
+   "grade": "A",
+   "score": 90,
+   "fileCount": 21,
+   "totalBytes": 64326,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (5 files)",
+     "severity": "medium",
+     "file": "dist/aliases-and-guards.js.map",
+     "occurrences": 5,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-02T03:17:26.730Z"
   },
   "valibot": {
    "name": "valibot",

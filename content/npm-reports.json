@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T03:17:28.034Z",
+ "generatedAt": "2026-12-03T03:17:25.158Z",
  "reports": {
   "@0xinsider/sdk": {
    "name": "@0xinsider/sdk",
@@ -657,6 +657,42 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:29.669Z"
+  },
+  "@ai-sdk-tools/agents": {
+   "name": "@ai-sdk-tools/agents",
+   "version": "1.2.0",
+   "description": "Multi-agent orchestration system built on AI SDK v5 - handoffs, routing, and coordination for any AI provider",
+   "weeklyDownloads": 5355,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 9,
+   "totalBytes": 472721,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:15.299Z"
   },
   "@ai-sdk/amazon-bedrock": {
    "name": "@ai-sdk/amazon-bedrock",
@@ -2095,13 +2131,13 @@
   },
   "@angular-devkit/core": {
    "name": "@angular-devkit/core",
-   "version": "22.2.7",
+   "version": "22.3.0",
    "description": "Angular DevKit - Core Utility Library",
-   "weeklyDownloads": 37352133,
+   "weeklyDownloads": 37722214,
    "grade": "B",
    "score": 88,
    "fileCount": 168,
-   "totalBytes": 407175,
+   "totalBytes": 406184,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -2119,17 +2155,17 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:27.458Z"
+   "scannedAt": "2026-12-03T03:17:24.125Z"
   },
   "@angular-devkit/schematics": {
    "name": "@angular-devkit/schematics",
-   "version": "22.2.7",
+   "version": "22.3.0",
    "description": "Angular Schematics - Library",
-   "weeklyDownloads": 32278030,
+   "weeklyDownloads": 32194662,
    "grade": "B",
    "score": 88,
-   "fileCount": 178,
-   "totalBytes": 365407,
+   "fileCount": 175,
+   "totalBytes": 365615,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -2147,7 +2183,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:27.620Z"
+   "scannedAt": "2026-12-03T03:17:24.273Z"
   },
   "@angular-devkit/schematics-cli": {
    "name": "@angular-devkit/schematics-cli",
@@ -2207,41 +2243,13 @@
   },
   "@angular/cli": {
    "name": "@angular/cli",
-   "version": "22.2.7",
+   "version": "22.3.0",
    "description": "CLI tool for Angular",
-   "weeklyDownloads": 7279251,
-   "grade": "B",
-   "score": 88,
-   "fileCount": 351,
-   "totalBytes": 1600740,
-   "counts": {
-    "critical": 0,
-    "high": 0,
-    "medium": 1,
-    "low": 0
-   },
-   "findings": [
-    {
-     "ruleId": "source-map",
-     "title": "Source map published (109 files)",
-     "severity": "medium",
-     "file": "src/commands/mcp/tools/ai-tutor.js.map",
-     "occurrences": 109,
-     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
-    }
-   ],
-   "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:27.886Z"
-  },
-  "@anthropic-ai/claude-agent-sdk": {
-   "name": "@anthropic-ai/claude-agent-sdk",
-   "version": "0.3.326",
-   "description": "SDK for building AI agents with Claude Code's capabilities. Programmatically interact with Claude to build autonomous agents that can understand codebases, edit files, and execute workflows.",
-   "weeklyDownloads": 19150368,
+   "weeklyDownloads": 7507625,
    "grade": "A",
    "score": 100,
-   "fileCount": 32,
-   "totalBytes": 5474496,
+   "fileCount": 46,
+   "totalBytes": 771705,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -2250,7 +2258,26 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:28.179Z"
+   "scannedAt": "2026-12-03T03:17:24.492Z"
+  },
+  "@anthropic-ai/claude-agent-sdk": {
+   "name": "@anthropic-ai/claude-agent-sdk",
+   "version": "0.3.335",
+   "description": "SDK for building AI agents with Claude Code's capabilities. Programmatically interact with Claude to build autonomous agents that can understand codebases, edit files, and execute workflows.",
+   "weeklyDownloads": 19574997,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 31,
+   "totalBytes": 5274825,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:24.747Z"
   },
   "@anthropic-ai/sandbox-runtime": {
    "name": "@anthropic-ai/sandbox-runtime",
@@ -3281,6 +3308,25 @@
    "withheld": 0,
    "scannedAt": "2026-12-01T03:17:19.736Z"
   },
+  "@better-auth/kysely-adapter": {
+   "name": "@better-auth/kysely-adapter",
+   "version": "1.7.29",
+   "description": "Kysely adapter for Better Auth",
+   "weeklyDownloads": 18240735,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 10,
+   "totalBytes": 57945,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:18.156Z"
+  },
   "@better-auth/mcp": {
    "name": "@better-auth/mcp",
    "version": "1.7.28",
@@ -3460,6 +3506,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-27T03:17:33.910Z"
+  },
+  "@briq-cloud/sdk": {
+   "name": "@briq-cloud/sdk",
+   "version": "0.2.0",
+   "description": "The TypeScript client for briq's REST API: run databases, sandboxes and any OCI image for your agents.",
+   "weeklyDownloads": 3490,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 5,
+   "totalBytes": 100484,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:09.683Z"
   },
   "@brizz/sdk": {
    "name": "@brizz/sdk",
@@ -4661,6 +4726,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:30.751Z"
   },
+  "@coralogix/browser": {
+   "name": "@coralogix/browser",
+   "version": "5.0.0",
+   "description": "Official Coralogix SDK for browsers",
+   "weeklyDownloads": 313838,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 163,
+   "totalBytes": 680118,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:06.640Z"
+  },
   "@cotal-ai/core": {
    "name": "@cotal-ai/core",
    "version": "0.192.0",
@@ -5536,6 +5620,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-12-02T03:17:27.277Z"
+  },
+  "@expo/prebuild-config": {
+   "name": "@expo/prebuild-config",
+   "version": "58.0.21",
+   "description": "Get the prebuild config",
+   "weeklyDownloads": 19717150,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 72,
+   "totalBytes": 123689,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (23 files)",
+     "severity": "medium",
+     "file": "build/getAutolinkedPackages.js.map",
+     "occurrences": 23,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:19.099Z"
   },
   "@fal-ai/client": {
    "name": "@fal-ai/client",
@@ -9106,13 +9218,13 @@
   },
   "@module-federation/sdk": {
    "name": "@module-federation/sdk",
-   "version": "2.9.3",
+   "version": "2.9.5",
    "description": "A sdk for support module federation",
-   "weeklyDownloads": 14866334,
+   "weeklyDownloads": 14650108,
    "grade": "C",
    "score": 70,
-   "fileCount": 120,
-   "totalBytes": 377950,
+   "fileCount": 126,
+   "totalBytes": 409799,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -9122,15 +9234,15 @@
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source (32 files)",
+     "title": "Source map embeds full original source (34 files)",
      "severity": "high",
      "file": "dist/constant.cjs.map",
-     "occurrences": 32,
+     "occurrences": 34,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:28.410Z"
+   "scannedAt": "2026-12-03T03:17:24.959Z"
   },
   "@molecule/app-http": {
    "name": "@molecule/app-http",
@@ -9159,6 +9271,72 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:16.798Z"
+  },
+  "@mui/material": {
+   "name": "@mui/material",
+   "version": "9.6.0",
+   "description": "Material UI is an open-source React component library that implements Google's Material Design. It's comprehensive and can be used in production out of the box.",
+   "weeklyDownloads": 13973377,
+   "grade": "B",
+   "score": 79,
+   "fileCount": 2756,
+   "totalBytes": 8703158,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "internal-docs",
+     "title": "Internal documentation",
+     "severity": "medium",
+     "file": "docs/material-ui/discover-more/roadmap.md",
+     "occurrences": 1,
+     "advice": "Roadmaps and internal docs can reveal unreleased features. Keep them out of the package."
+    }
+   ],
+   "withheld": 1,
+   "scannedAt": "2026-12-03T03:17:22.988Z"
+  },
+  "@mui/system": {
+   "name": "@mui/system",
+   "version": "9.6.0",
+   "description": "MUI System is a set of CSS utilities to help you build custom designs more efficiently. It makes it possible to rapidly lay out custom designs.",
+   "weeklyDownloads": 14871698,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 456,
+   "totalBytes": 728413,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:22.067Z"
+  },
+  "@mui/types": {
+   "name": "@mui/types",
+   "version": "9.6.0",
+   "description": "Utility types for Material UI.",
+   "weeklyDownloads": 18515649,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 12,
+   "totalBytes": 77560,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:20.174Z"
   },
   "@mui/utils": {
    "name": "@mui/utils",
@@ -9426,6 +9604,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:48:15.750Z"
+  },
+  "@nestjs/common": {
+   "name": "@nestjs/common",
+   "version": "12.6.3",
+   "description": "Decorators, pipes, exceptions and utilities for NestJS applications: @Controller(), @Injectable(), @Body(), ValidationPipe, HttpException and more.",
+   "weeklyDownloads": 24373082,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 419,
+   "totalBytes": 619504,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:18.305Z"
   },
   "@nestjs/core": {
    "name": "@nestjs/core",
@@ -9852,7 +10049,7 @@
    "name": "@octokit/core",
    "version": "7.0.8",
    "description": "Extendable client for GitHub's REST & GraphQL APIs",
-   "weeklyDownloads": 47206925,
+   "weeklyDownloads": 46270294,
    "grade": "A",
    "score": 100,
    "fileCount": 8,
@@ -9865,7 +10062,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:27.303Z"
+   "scannedAt": "2026-12-03T03:17:23.951Z"
   },
   "@octokit/oauth-app": {
    "name": "@octokit/oauth-app",
@@ -9955,7 +10152,7 @@
    "name": "@octokit/plugin-paginate-rest",
    "version": "16.0.0",
    "description": "Octokit plugin to paginate REST API endpoint responses",
-   "weeklyDownloads": 47441877,
+   "weeklyDownloads": 46545334,
    "grade": "B",
    "score": 85,
    "fileCount": 22,
@@ -9977,13 +10174,13 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:26.409Z"
+   "scannedAt": "2026-12-03T03:17:23.265Z"
   },
   "@octokit/plugin-request-log": {
    "name": "@octokit/plugin-request-log",
    "version": "6.0.0",
    "description": "Log all requests and request errors",
-   "weeklyDownloads": 26515525,
+   "weeklyDownloads": null,
    "grade": "A",
    "score": 100,
    "fileCount": 7,
@@ -9996,13 +10193,13 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:28.484Z"
+   "scannedAt": "2026-12-03T03:17:25.017Z"
   },
   "@octokit/plugin-rest-endpoint-methods": {
    "name": "@octokit/plugin-rest-endpoint-methods",
    "version": "18.0.0",
    "description": "Octokit plugin adding one method for all of api.github.com REST API endpoints",
-   "weeklyDownloads": 41415024,
+   "weeklyDownloads": 40533052,
    "grade": "B",
    "score": 76,
    "fileCount": 18,
@@ -10024,7 +10221,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:27.107Z"
+   "scannedAt": "2026-12-03T03:17:23.859Z"
   },
   "@octokit/rest": {
    "name": "@octokit/rest",
@@ -10066,7 +10263,7 @@
    "name": "@octokit/types",
    "version": "18.0.0",
    "description": "Shared TypeScript definitions for Octokit projects",
-   "weeklyDownloads": 91905162,
+   "weeklyDownloads": 91071225,
    "grade": "A",
    "score": 100,
    "fileCount": 24,
@@ -10079,7 +10276,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:26.320Z"
+   "scannedAt": "2026-12-03T03:17:23.106Z"
   },
   "@octokit/webhooks-methods": {
    "name": "@octokit/webhooks-methods",
@@ -12544,6 +12741,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:16.168Z"
+  },
+  "@storybook/addon-a11y": {
+   "name": "@storybook/addon-a11y",
+   "version": "11.0.1",
+   "description": "Storybook Addon A11y: Test UI component compliance with WCAG web accessibility standards",
+   "weeklyDownloads": 19266746,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 16,
+   "totalBytes": 187702,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:20.599Z"
   },
   "@storybook/addon-docs": {
    "name": "@storybook/addon-docs",
@@ -15691,6 +15907,42 @@
    "withheld": 0,
    "scannedAt": "2026-11-23T03:17:32.095Z"
   },
+  "@xyflow/react": {
+   "name": "@xyflow/react",
+   "version": "13.0.3",
+   "description": "React Flow - A highly customizable React library for building node-based editors and interactive flow charts.",
+   "weeklyDownloads": 21340032,
+   "grade": "B",
+   "score": 79,
+   "fileCount": 140,
+   "totalBytes": 1319032,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:19.393Z"
+  },
   "@zapier/kitcore": {
    "name": "@zapier/kitcore",
    "version": "0.23.0",
@@ -16128,71 +16380,39 @@
   },
   "ai": {
    "name": "ai",
-   "version": "7.0.173",
+   "version": "7.0.188",
    "description": "AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model using the Vercel AI Gateway or go direct to OpenAI, Anthropic, Google, or any other model pro",
-   "weeklyDownloads": 45776702,
-   "grade": "D",
-   "score": 37,
-   "fileCount": 727,
-   "totalBytes": 8898773,
+   "weeklyDownloads": 43244598,
+   "grade": "C",
+   "score": 64,
+   "fileCount": 744,
+   "totalBytes": 8582893,
    "counts": {
     "critical": 0,
-    "high": 3,
-    "medium": 3,
+    "high": 1,
+    "medium": 1,
     "low": 1
    },
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source",
+     "title": "Source map embeds full original source (4 files)",
      "severity": "high",
-     "file": "dist/index.js.map",
-     "occurrences": 1,
-     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
-    },
-    {
-     "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source",
-     "severity": "high",
-     "file": "dist/internal/index.js.map",
-     "occurrences": 1,
-     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
-    },
-    {
-     "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source",
-     "severity": "high",
-     "file": "dist/test/index.js.map",
-     "occurrences": 1,
+     "file": "dist/default-stop-condition-BzIa4KHU.js.map",
+     "occurrences": 4,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
     {
      "ruleId": "source-map",
-     "title": "Source map published",
+     "title": "Source map published (4 files)",
      "severity": "medium",
-     "file": "dist/index.d.ts.map",
-     "occurrences": 1,
-     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
-    },
-    {
-     "ruleId": "source-map",
-     "title": "Source map published",
-     "severity": "medium",
-     "file": "dist/internal/index.d.ts.map",
-     "occurrences": 1,
-     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
-    },
-    {
-     "ruleId": "source-map",
-     "title": "Source map published",
-     "severity": "medium",
-     "file": "dist/test/index.d.ts.map",
-     "occurrences": 1,
+     "file": "dist/index-Dg74caoY.d.ts.map",
+     "occurrences": 4,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 1,
-   "scannedAt": "2026-11-17T01:45:26.920Z"
+   "scannedAt": "2026-12-03T03:17:23.640Z"
   },
   "ai-ctrf": {
    "name": "ai-ctrf",
@@ -16757,6 +16977,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:25.970Z"
+  },
+  "auto-bind": {
+   "name": "auto-bind",
+   "version": "5.0.1",
+   "description": "Automatically bind methods to their class instance",
+   "weeklyDownloads": 19943659,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 7,
+   "totalBytes": 6800,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:20.000Z"
   },
   "azure-openai": {
    "name": "azure-openai",
@@ -17632,7 +17871,7 @@
    "name": "cloudevents",
    "version": "10.0.0",
    "description": "CloudEvents SDK for JavaScript",
-   "weeklyDownloads": 4013044,
+   "weeklyDownloads": null,
    "grade": "B",
    "score": 85,
    "fileCount": 39,
@@ -17654,7 +17893,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:28.578Z"
+   "scannedAt": "2026-12-03T03:17:25.158Z"
   },
   "cloudflare-api-js": {
    "name": "cloudflare-api-js",
@@ -18019,6 +18258,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-12-02T03:17:22.726Z"
+  },
+  "critical": {
+   "name": "critical",
+   "version": "9.1.0",
+   "description": "Extract & inline critical-path CSS — two engines, automatic routing, agent-native.",
+   "weeklyDownloads": 33443,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 14,
+   "totalBytes": 77023,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:17.361Z"
   },
   "cross-fetch": {
    "name": "cross-fetch",
@@ -18810,6 +19068,25 @@
    "withheld": 0,
    "scannedAt": "2026-12-01T03:17:22.676Z"
   },
+  "estree-util-build-jsx": {
+   "name": "estree-util-build-jsx",
+   "version": "3.0.1",
+   "description": "Transform JSX in estrees to function calls (for react, preact, and most hyperscript interfaces)",
+   "weeklyDownloads": 14808418,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 7,
+   "totalBytes": 37017,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:22.210Z"
+  },
   "eve": {
    "name": "eve",
    "version": "1.5.0",
@@ -19430,6 +19707,62 @@
    "withheld": 4,
    "scannedAt": "2026-11-23T03:17:24.315Z"
   },
+  "goober": {
+   "name": "goober",
+   "version": "2.2.0",
+   "description": "A less than 1KB css-in-js solution",
+   "weeklyDownloads": 18826518,
+   "grade": "A",
+   "score": 98,
+   "fileCount": 63,
+   "totalBytes": 126384,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 1
+   },
+   "findings": [
+    {
+     "ruleId": "test-coverage",
+     "title": "Coverage / test output",
+     "severity": "low",
+     "file": "global/src/__tests__/__snapshots__/integration.test.js.snap",
+     "occurrences": 1,
+     "advice": "Coverage output bloats the package and can embed full source."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:19.817Z"
+  },
+  "grab-api.js": {
+   "name": "grab-api.js",
+   "version": "3.0.6",
+   "description": "The grab() request function on its own — one function, zero dependencies, minimalist syntax, with auto-JSON, dedupe, caching, retries, rate-limiting, mock testing, pagination and a DevTools overlay. T",
+   "weeklyDownloads": 5098,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 29,
+   "totalBytes": 2481458,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (12 files)",
+     "severity": "high",
+     "file": "dist/browser-D4UVBgTq.js.map",
+     "occurrences": 12,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:09.036Z"
+  },
   "grab-url": {
    "name": "grab-url",
    "version": "3.0.10",
@@ -19560,6 +19893,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:40.616Z"
+  },
+  "heap-js": {
+   "name": "heap-js",
+   "version": "4.0.0",
+   "description": "Fast binary heap and priority queue for JavaScript and TypeScript: min heap, max heap, top K, and async comparators. Includes Python heapq and Java PriorityQueue methods.",
+   "weeklyDownloads": 15811422,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 7,
+   "totalBytes": 278814,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:17.997Z"
   },
   "hercai": {
    "name": "hercai",
@@ -19899,6 +20251,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-19T03:17:11.575Z"
+  },
+  "inline-style-prefixer": {
+   "name": "inline-style-prefixer",
+   "version": "7.0.1",
+   "description": "Run-time Autoprefixer for JavaScript style objects",
+   "weeklyDownloads": 15752716,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 59,
+   "totalBytes": 76133,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:22.346Z"
   },
   "input-otp": {
    "name": "input-otp",
@@ -20800,6 +21171,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-23T03:17:33.632Z"
   },
+  "llmverify": {
+   "name": "llmverify",
+   "version": "1.8.0",
+   "description": "AI Output Verification Toolkit — Local-first LLM safety, hallucination risk signals, PII redaction, prompt injection defense, and runtime monitoring. Zero telemetry. OWASP LLM Top 10 aligned.",
+   "weeklyDownloads": 12075,
+   "grade": "C",
+   "score": 60,
+   "fileCount": 260,
+   "totalBytes": 2489774,
+   "counts": {
+    "critical": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 1,
+   "scannedAt": "2026-12-03T03:17:13.248Z"
+  },
   "log-symbols": {
    "name": "log-symbols",
    "version": "7.0.1",
@@ -20865,6 +21255,25 @@
    ],
    "withheld": 10,
    "scannedAt": "2026-11-23T03:17:34.693Z"
+  },
+  "lru.min": {
+   "name": "lru.min",
+   "version": "1.1.5",
+   "description": "🔥 An extremely fast and efficient LRU cache for JavaScript with high compatibility (including Browsers).",
+   "weeklyDownloads": 23022572,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 7,
+   "totalBytes": 33548,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:17.673Z"
   },
   "mana": {
    "name": "mana",
@@ -21453,6 +21862,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-23T03:17:12.041Z"
   },
+  "nanostores": {
+   "name": "nanostores",
+   "version": "1.5.5",
+   "description": "A tiny (351 bytes) state manager for React/Preact/Vue/Svelte with many atomic tree-shakable stores",
+   "weeklyDownloads": 19929985,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 30,
+   "totalBytes": 55000,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:20.759Z"
+  },
   "native-run": {
    "name": "native-run",
    "version": "2.1.0",
@@ -21954,6 +22382,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-29T03:17:21.487Z"
+  },
+  "openapi-typescript": {
+   "name": "openapi-typescript",
+   "version": "7.13.0",
+   "description": "Convert OpenAPI 3.0 & 3.1 schemas to TypeScript",
+   "weeklyDownloads": 18072433,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 105,
+   "totalBytes": 878193,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (38 files)",
+     "severity": "high",
+     "file": "dist/transform/components-object.cjs.map",
+     "occurrences": 38,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:18.418Z"
   },
   "openapi-zod-ts": {
    "name": "openapi-zod-ts",
@@ -22732,6 +23188,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:33.808Z"
   },
+  "qrcode.react": {
+   "name": "qrcode.react",
+   "version": "4.2.0",
+   "description": "React component to generate QR codes",
+   "weeklyDownloads": 15022908,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 9,
+   "totalBytes": 114980,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:20.912Z"
+  },
   "railway": {
    "name": "railway",
    "version": "3.17.0",
@@ -22835,6 +23310,78 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-30T03:17:14.655Z"
+  },
+  "react-dropzone": {
+   "name": "react-dropzone",
+   "version": "20.2.1",
+   "description": "Simple HTML5 drag-drop zone with React.js",
+   "weeklyDownloads": 18123907,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 11,
+   "totalBytes": 350609,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:18.745Z"
+  },
+  "react-error-boundary": {
+   "name": "react-error-boundary",
+   "version": "6.1.6",
+   "description": "Simple reusable React error boundary component",
+   "weeklyDownloads": 19303181,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 8,
+   "totalBytes": 52459,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/react-error-boundary.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/react-error-boundary.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:19.253Z"
   },
   "react-fast-compare": {
    "name": "react-fast-compare",
@@ -22983,6 +23530,62 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-12-02T03:17:28.034Z"
+  },
+  "react-native-is-edge-to-edge": {
+   "name": "react-native-is-edge-to-edge",
+   "version": "1.3.1",
+   "description": "Detect react-native-edge-to-edge package install",
+   "weeklyDownloads": 14993343,
+   "grade": "B",
+   "score": 76,
+   "fileCount": 13,
+   "totalBytes": 16247,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (4 files)",
+     "severity": "high",
+     "file": "dist/index.android.js.map",
+     "occurrences": 4,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:21.230Z"
+  },
+  "react-native-reanimated": {
+   "name": "react-native-reanimated",
+   "version": "4.8.0",
+   "description": "More powerful alternative to Animated library for React Native.",
+   "weeklyDownloads": 14315206,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 2502,
+   "totalBytes": 5569518,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (839 files)",
+     "severity": "medium",
+     "file": "lib/typescript/Animated.d.ts.map",
+     "occurrences": 839,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:21.914Z"
   },
   "react-reconciler": {
    "name": "react-reconciler",
@@ -23866,6 +24469,42 @@
    "withheld": 0,
    "scannedAt": "2026-12-01T03:17:21.440Z"
   },
+  "stream-markdown-parser": {
+   "name": "stream-markdown-parser",
+   "version": "1.2.32",
+   "description": "Framework-agnostic streaming Markdown parser that outputs structured nodes for Markstream renderers and custom render pipelines.",
+   "weeklyDownloads": 83778,
+   "grade": "B",
+   "score": 79,
+   "fileCount": 10,
+   "totalBytes": 3674021,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:10.550Z"
+  },
   "string-width": {
    "name": "string-width",
    "version": "9.0.0",
@@ -23884,6 +24523,34 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:04.286Z"
+  },
+  "styled-components": {
+   "name": "styled-components",
+   "version": "6.7.0",
+   "description": "Fast, expressive styling for React.",
+   "weeklyDownloads": 13853703,
+   "grade": "C",
+   "score": 71,
+   "fileCount": 158,
+   "totalBytes": 2168761,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (8 files)",
+     "severity": "high",
+     "file": "dist/styled-components.browser.cjs.js.map",
+     "occurrences": 8,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:21.097Z"
   },
   "sucrase": {
    "name": "sucrase",
@@ -25175,6 +25842,25 @@
    "findings": [],
    "withheld": 0,
    "scannedAt": "2026-11-17T03:17:20.223Z"
+  },
+  "which-command": {
+   "name": "which-command",
+   "version": "0.1.0",
+   "description": "Find the absolute path to a command's executable, like the Unix `which` command",
+   "weeklyDownloads": 7948812,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 6,
+   "totalBytes": 15855,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-03T03:17:08.004Z"
   },
   "whisper.rn": {
    "name": "whisper.rn",

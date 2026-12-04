@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:17:25.158Z",
+ "generatedAt": "2026-12-04T03:17:35.221Z",
  "reports": {
   "@0xinsider/sdk": {
    "name": "@0xinsider/sdk",
@@ -240,13 +240,13 @@
   },
   "@agentclientprotocol/claude-agent-acp": {
    "name": "@agentclientprotocol/claude-agent-acp",
-   "version": "0.107.3",
+   "version": "0.114.0",
    "description": "An ACP-compatible coding agent powered by the Claude Agent SDK (TypeScript)",
    "weeklyDownloads": null,
    "grade": "B",
    "score": 88,
-   "fileCount": 468,
-   "totalBytes": 2981760,
+   "fileCount": 507,
+   "totalBytes": 3442747,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -256,15 +256,15 @@
    "findings": [
     {
      "ruleId": "source-map",
-     "title": "Source map published (155 files)",
+     "title": "Source map published (168 files)",
      "severity": "medium",
      "file": "dist/v1/acp-agent.d.ts.map",
-     "occurrences": 155,
+     "occurrences": 168,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:44.294Z"
+   "scannedAt": "2026-12-04T03:17:34.583Z"
   },
   "@agentic/core": {
    "name": "@agentic/core",
@@ -293,6 +293,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-25T03:17:25.337Z"
+  },
+  "@agents-dev/cli": {
+   "name": "@agents-dev/cli",
+   "version": "0.9.4",
+   "description": "One config to rule them all — sync MCP servers, skills and AGENTS.md across 18 AI coding tools, and package them as Agent Plugins.",
+   "weeklyDownloads": 35505,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 277,
+   "totalBytes": 1560299,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (86 files)",
+     "severity": "medium",
+     "file": "dist/core/agentPlugin.js.map",
+     "occurrences": 86,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:19.234Z"
   },
   "@agentskit/adapters": {
    "name": "@agentskit/adapters",
@@ -1370,6 +1398,50 @@
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:26.767Z"
   },
+  "@ai-sdk/harness-claude-code": {
+   "name": "@ai-sdk/harness-claude-code",
+   "version": "1.0.206",
+   "description": "`HarnessV1` adapter backed by [`@anthropic-ai/claude-agent-sdk`](https://www.npmjs.com/package/@anthropic-ai/claude-agent-sdk), which drives the `claude` CLI. The adapter ships a bridge process that r",
+   "weeklyDownloads": 447308,
+   "grade": "C",
+   "score": 64,
+   "fileCount": 33,
+   "totalBytes": 1959901,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/bridge/index.mjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:10.366Z"
+  },
   "@ai-sdk/mcp": {
    "name": "@ai-sdk/mcp",
    "version": "2.0.101",
@@ -1806,6 +1878,42 @@
    "withheld": 0,
    "scannedAt": "2026-11-21T03:17:12.181Z"
   },
+  "@ai-sdk/typesafe-ai": {
+   "name": "@ai-sdk/typesafe-ai",
+   "version": "3.0.47",
+   "description": "AI SDK integration for Typesafe AI",
+   "weeklyDownloads": 606094,
+   "grade": "B",
+   "score": 79,
+   "fileCount": 18,
+   "totalBytes": 103817,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/index.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map",
+     "title": "Source map published",
+     "severity": "medium",
+     "file": "dist/index.d.ts.map",
+     "occurrences": 1,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:10.753Z"
+  },
   "@ai-sdk/ui-utils": {
    "name": "@ai-sdk/ui-utils",
    "version": "1.2.11",
@@ -2047,13 +2155,13 @@
   },
   "@angular-devkit/architect": {
    "name": "@angular-devkit/architect",
-   "version": "0.2202.7",
+   "version": "0.2203.0",
    "description": "Angular Build Facade",
-   "weeklyDownloads": 10744102,
+   "weeklyDownloads": 11073173,
    "grade": "B",
    "score": 88,
    "fileCount": 114,
-   "totalBytes": 262778,
+   "totalBytes": 263232,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -2071,7 +2179,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:32.101Z"
+   "scannedAt": "2026-12-04T03:17:22.744Z"
   },
   "@angular-devkit/build-angular": {
    "name": "@angular-devkit/build-angular",
@@ -2103,9 +2211,9 @@
   },
   "@angular-devkit/build-webpack": {
    "name": "@angular-devkit/build-webpack",
-   "version": "0.2202.7",
+   "version": "0.2203.0",
    "description": "Webpack Builder for Architect",
-   "weeklyDownloads": 4092492,
+   "weeklyDownloads": 4227681,
    "grade": "B",
    "score": 89,
    "fileCount": 27,
@@ -2127,7 +2235,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:35.685Z"
+   "scannedAt": "2026-12-04T03:17:25.198Z"
   },
   "@angular-devkit/core": {
    "name": "@angular-devkit/core",
@@ -2187,9 +2295,9 @@
   },
   "@angular-devkit/schematics-cli": {
    "name": "@angular-devkit/schematics-cli",
-   "version": "22.2.7",
+   "version": "22.3.0",
    "description": "Angular Schematics - CLI",
-   "weeklyDownloads": 12128579,
+   "weeklyDownloads": 12327540,
    "grade": "A",
    "score": 90,
    "fileCount": 44,
@@ -2211,17 +2319,17 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:30.759Z"
+   "scannedAt": "2026-12-04T03:17:21.664Z"
   },
   "@angular/build": {
    "name": "@angular/build",
-   "version": "22.2.7",
+   "version": "22.3.0",
    "description": "Official build system for Angular",
-   "weeklyDownloads": 6608988,
+   "weeklyDownloads": 6850870,
    "grade": "B",
    "score": 88,
-   "fileCount": 654,
-   "totalBytes": 2453900,
+   "fileCount": 706,
+   "totalBytes": 2744520,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -2231,15 +2339,15 @@
    "findings": [
     {
      "ruleId": "source-map",
-     "title": "Source map published (213 files)",
+     "title": "Source map published (230 files)",
      "severity": "medium",
      "file": "src/utils/index-file/add-event-dispatch-contract.js.map",
-     "occurrences": 213,
+     "occurrences": 230,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:33.265Z"
+   "scannedAt": "2026-12-04T03:17:23.314Z"
   },
   "@angular/cli": {
    "name": "@angular/cli",
@@ -2650,13 +2758,13 @@
   },
   "@assistant-ui/react": {
    "name": "@assistant-ui/react",
-   "version": "0.15.36",
+   "version": "0.15.38",
    "description": "Open-source TypeScript/React library for building production-grade AI chat experiences",
-   "weeklyDownloads": 3204725,
+   "weeklyDownloads": 3646946,
    "grade": "C",
    "score": 58,
-   "fileCount": 1152,
-   "totalBytes": 3045329,
+   "fileCount": 1147,
+   "totalBytes": 3058054,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -2666,23 +2774,23 @@
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source (192 files)",
+     "title": "Source map embeds full original source (191 files)",
      "severity": "high",
      "file": "dist/primitives/actionBar.js.map",
-     "occurrences": 192,
+     "occurrences": 191,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
     {
      "ruleId": "source-map",
-     "title": "Source map published (214 files)",
+     "title": "Source map published (213 files)",
      "severity": "medium",
      "file": "dist/primitives/actionBar.d.ts.map",
-     "occurrences": 214,
+     "occurrences": 213,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:37.214Z"
+   "scannedAt": "2026-12-04T03:17:27.390Z"
   },
   "@assistant-ui/react-ai-sdk": {
    "name": "@assistant-ui/react-ai-sdk",
@@ -3125,7 +3233,7 @@
    "name": "@base-org/account",
    "version": "2.6.0",
    "description": "Base Account SDK",
-   "weeklyDownloads": 3263849,
+   "weeklyDownloads": 3268154,
    "grade": "B",
    "score": 88,
    "fileCount": 531,
@@ -3147,7 +3255,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:36.296Z"
+   "scannedAt": "2026-12-04T03:17:26.007Z"
   },
   "@base-ui/react": {
    "name": "@base-ui/react",
@@ -3170,13 +3278,13 @@
   },
   "@base44/sdk": {
    "name": "@base44/sdk",
-   "version": "0.8.62",
+   "version": "0.8.64",
    "description": "JavaScript SDK for Base44 API",
-   "weeklyDownloads": 10444498,
+   "weeklyDownloads": 6162509,
    "grade": "A",
    "score": 100,
-   "fileCount": 105,
-   "totalBytes": 455331,
+   "fileCount": 109,
+   "totalBytes": 467036,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -3185,7 +3293,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:31.271Z"
+   "scannedAt": "2026-12-04T03:17:22.010Z"
   },
   "@bastani/atomic-ai": {
    "name": "@bastani/atomic-ai",
@@ -3835,6 +3943,34 @@
    "withheld": 0,
    "scannedAt": "2026-11-24T03:17:32.841Z"
   },
+  "@claude-flow/cli-core": {
+   "name": "@claude-flow/cli-core",
+   "version": "3.7.8",
+   "description": "Lightweight core CLI surface for Claude Flow — memory + hooks commands only. Designed to load fast on cold npx cache (<5s) so plugin skills don't race the 30s MCP-startup timeout. The full @claude-flo",
+   "weeklyDownloads": 48361,
+   "grade": "B",
+   "score": 88,
+   "fileCount": 46,
+   "totalBytes": 176511,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map",
+     "title": "Source map published (22 files)",
+     "severity": "medium",
+     "file": "dist/src/memory/backend.d.ts.map",
+     "occurrences": 22,
+     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:17.956Z"
+  },
   "@claude-flow/neural": {
    "name": "@claude-flow/neural",
    "version": "3.1.2",
@@ -4162,13 +4298,13 @@
   },
   "@coinbase/cdp-sdk": {
    "name": "@coinbase/cdp-sdk",
-   "version": "1.62.0",
+   "version": "1.64.0",
    "description": "SDK for interacting with the Coinbase Developer Platform Wallet API",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 1436925,
    "grade": "F",
    "score": 0,
-   "fileCount": 2652,
-   "totalBytes": 8738523,
+   "fileCount": 2764,
+   "totalBytes": 8088177,
    "counts": {
     "critical": 13,
     "high": 0,
@@ -4178,15 +4314,15 @@
    "findings": [
     {
      "ruleId": "source-map",
-     "title": "Source map published (1134 files)",
+     "title": "Source map published (1182 files)",
      "severity": "medium",
      "file": "_types/x402/account-signers.d.ts.map",
-     "occurrences": 1134,
+     "occurrences": 1182,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 29,
-   "scannedAt": "2026-11-17T01:45:40.715Z"
+   "scannedAt": "2026-12-04T03:17:30.700Z"
   },
   "@comark/vue": {
    "name": "@comark/vue",
@@ -4234,6 +4370,25 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:07.323Z"
+  },
+  "@composio/anthropic": {
+   "name": "@composio/anthropic",
+   "version": "0.11.10",
+   "description": "Non-Agentic Provider for Anthropic in Composio SDK",
+   "weeklyDownloads": 4060,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 5,
+   "totalBytes": 30228,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:17.012Z"
   },
   "@confighub/api": {
    "name": "@confighub/api",
@@ -4775,31 +4930,22 @@
   },
   "@daytona/sdk": {
    "name": "@daytona/sdk",
-   "version": "0.232.0",
-   "description": "Daytona TypeScript SDK for sandbox management and code execution",
-   "weeklyDownloads": 905119,
-   "grade": "B",
-   "score": 88,
-   "fileCount": 205,
-   "totalBytes": 2071763,
+   "version": "2.8.0",
+   "description": "Daytona TypeScript SDK.",
+   "weeklyDownloads": 928191,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 578,
+   "totalBytes": 7191041,
    "counts": {
     "critical": 0,
     "high": 0,
-    "medium": 1,
+    "medium": 0,
     "low": 0
    },
-   "findings": [
-    {
-     "ruleId": "source-map",
-     "title": "Source map published (66 files)",
-     "severity": "medium",
-     "file": "cjs/utils/Binary.js.map",
-     "occurrences": 66,
-     "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
-    }
-   ],
+   "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:38.473Z"
+   "scannedAt": "2026-12-04T03:17:28.797Z"
   },
   "@daytonaio/sdk": {
    "name": "@daytonaio/sdk",
@@ -6292,7 +6438,7 @@
    "name": "@hey-api/openapi-ts",
    "version": "0.99.0",
    "description": "🌀 OpenAPI to TypeScript code generator. Production-grade SDKs, Zod schemas, TanStack Query hooks, and 20+ plugins. Used by Vercel, OpenCode, and PayPal.",
-   "weeklyDownloads": 7578826,
+   "weeklyDownloads": 7661072,
    "grade": "B",
    "score": 76,
    "fileCount": 61,
@@ -6314,7 +6460,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:34.219Z"
+   "scannedAt": "2026-12-04T03:17:24.177Z"
   },
   "@hiero-ledger/cryptography": {
    "name": "@hiero-ledger/cryptography",
@@ -6403,7 +6549,7 @@
    "name": "@hubspot/api-client",
    "version": "14.1.3",
    "description": "NodeJS v3 [HubSpot API](https://developers.hubspot.com/docs/api/overview) SDK(Client) files",
-   "weeklyDownloads": 2139915,
+   "weeklyDownloads": 2223111,
    "grade": "B",
    "score": 88,
    "fileCount": 8280,
@@ -6425,7 +6571,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:40.270Z"
+   "scannedAt": "2026-12-04T03:17:30.140Z"
   },
   "@hue-run/sdk": {
    "name": "@hue-run/sdk",
@@ -8602,13 +8748,13 @@
   },
   "@mendable/firecrawl-js": {
    "name": "@mendable/firecrawl-js",
-   "version": "4.54.0",
-   "description": "JavaScript SDK for Firecrawl, the context API for AI agents: search, scrape, parse, crawl, map, and interact with the web, run Agent and Monitor jobs, and search scientific papers (PubMed, bioRxiv, me",
-   "weeklyDownloads": null,
+   "version": "4.58.0",
+   "description": "JavaScript SDK for Firecrawl, the knowledge infrastructure to make your agents smarter. Search, scrape and interact with the web, plus Firecrawl Alexandria, our library of everything else.",
+   "weeklyDownloads": 1217324,
    "grade": "A",
    "score": 100,
    "fileCount": 103,
-   "totalBytes": 1174903,
+   "totalBytes": 1188461,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -8617,7 +8763,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:42.983Z"
+   "scannedAt": "2026-12-04T03:17:33.214Z"
   },
   "@mercaria.co/sdk": {
    "name": "@mercaria.co/sdk",
@@ -9182,9 +9328,9 @@
   },
   "@module-federation/inject-external-runtime-core-plugin": {
    "name": "@module-federation/inject-external-runtime-core-plugin",
-   "version": "2.9.3",
+   "version": "2.9.5",
    "description": "A sdk for support module federation",
-   "weeklyDownloads": 3935888,
+   "weeklyDownloads": 3978406,
    "grade": "C",
    "score": 70,
    "fileCount": 11,
@@ -9214,7 +9360,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:35.142Z"
+   "scannedAt": "2026-12-04T03:17:24.908Z"
   },
   "@module-federation/sdk": {
    "name": "@module-federation/sdk",
@@ -9299,6 +9445,25 @@
    ],
    "withheld": 1,
    "scannedAt": "2026-12-03T03:17:22.988Z"
+  },
+  "@mui/private-theming": {
+   "name": "@mui/private-theming",
+   "version": "9.6.0",
+   "description": "Private - The React theme context to be shared between `@mui/styles` and `@mui/material`.",
+   "weeklyDownloads": 15010607,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 32,
+   "totalBytes": 78794,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:19.764Z"
   },
   "@mui/system": {
    "name": "@mui/system",
@@ -9993,7 +10158,7 @@
    "name": "@octokit/auth-oauth-device",
    "version": "8.0.5",
    "description": "GitHub OAuth Device authentication strategy for JavaScript",
-   "weeklyDownloads": 10090541,
+   "weeklyDownloads": 9913710,
    "grade": "B",
    "score": 85,
    "fileCount": 16,
@@ -10015,13 +10180,13 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:29.077Z"
+   "scannedAt": "2026-12-04T03:17:20.911Z"
   },
   "@octokit/auth-oauth-user": {
    "name": "@octokit/auth-oauth-user",
    "version": "6.0.4",
    "description": "Octokit authentication strategy for OAuth clients",
-   "weeklyDownloads": 10063980,
+   "weeklyDownloads": 9969774,
    "grade": "B",
    "score": 85,
    "fileCount": 18,
@@ -10043,7 +10208,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:29.581Z"
+   "scannedAt": "2026-12-04T03:17:21.262Z"
   },
   "@octokit/core": {
    "name": "@octokit/core",
@@ -10068,7 +10233,7 @@
    "name": "@octokit/oauth-app",
    "version": "8.0.4",
    "description": "GitHub OAuth toolset for Node.js",
-   "weeklyDownloads": 4798740,
+   "weeklyDownloads": 4456600,
    "grade": "B",
    "score": 85,
    "fileCount": 59,
@@ -10090,13 +10255,13 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:35.912Z"
+   "scannedAt": "2026-12-04T03:17:25.572Z"
   },
   "@octokit/oauth-methods": {
    "name": "@octokit/oauth-methods",
    "version": "6.0.5",
    "description": "Set of stateless request methods to create, check, reset, refresh, and delete user access tokens for OAuth and GitHub Apps",
-   "weeklyDownloads": 10180635,
+   "weeklyDownloads": 9996557,
    "grade": "B",
    "score": 85,
    "fileCount": 32,
@@ -10118,13 +10283,13 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:30.201Z"
+   "scannedAt": "2026-12-04T03:17:21.469Z"
   },
   "@octokit/plugin-paginate-graphql": {
    "name": "@octokit/plugin-paginate-graphql",
    "version": "6.0.0",
    "description": "Octokit plugin to paginate GraphQL API endpoint responses",
-   "weeklyDownloads": 4194763,
+   "weeklyDownloads": 3963125,
    "grade": "B",
    "score": 85,
    "fileCount": 23,
@@ -10146,7 +10311,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:37.621Z"
+   "scannedAt": "2026-12-04T03:17:27.579Z"
   },
   "@octokit/plugin-paginate-rest": {
    "name": "@octokit/plugin-paginate-rest",
@@ -10282,7 +10447,7 @@
    "name": "@octokit/webhooks-methods",
    "version": "6.0.0",
    "description": "Methods to handle GitHub Webhook requests",
-   "weeklyDownloads": 6555648,
+   "weeklyDownloads": 5842916,
    "grade": "C",
    "score": 70,
    "fileCount": 17,
@@ -10312,7 +10477,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:33.894Z"
+   "scannedAt": "2026-12-04T03:17:23.892Z"
   },
   "@oh-my-pi/omp-stats": {
    "name": "@oh-my-pi/omp-stats",
@@ -10642,13 +10807,13 @@
   },
   "@openai/codex-sdk": {
    "name": "@openai/codex-sdk",
-   "version": "0.169.0",
+   "version": "0.174.0",
    "description": "TypeScript SDK for Codex APIs.",
-   "weeklyDownloads": 2411392,
+   "weeklyDownloads": 2028813,
    "grade": "B",
    "score": 85,
    "fileCount": 6,
-   "totalBytes": 80303,
+   "totalBytes": 80315,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -10666,7 +10831,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:36.498Z"
+   "scannedAt": "2026-12-04T03:17:26.374Z"
   },
   "@openai/guardrails": {
    "name": "@openai/guardrails",
@@ -10698,13 +10863,13 @@
   },
   "@openapitools/openapi-generator-cli": {
    "name": "@openapitools/openapi-generator-cli",
-   "version": "2.42.2",
+   "version": "2.44.0",
    "description": "A npm package wrapper for OpenAPI Generator (https://github.com/OpenAPITools/openapi-generator), generates which API client libraries (SDK generation), server stubs, documentation and configuration au",
-   "weeklyDownloads": 2090444,
+   "weeklyDownloads": 1953836,
    "grade": "A",
    "score": 100,
    "fileCount": 4,
-   "totalBytes": 93306,
+   "totalBytes": 93546,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -10713,7 +10878,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:39.358Z"
+   "scannedAt": "2026-12-04T03:17:29.233Z"
   },
   "@openclaw/ai": {
    "name": "@openclaw/ai",
@@ -10847,13 +11012,13 @@
   },
   "@openrouter/sdk": {
    "name": "@openrouter/sdk",
-   "version": "1.5.107",
+   "version": "1.5.174",
    "description": "The OpenRouter TypeScript SDK is a type-safe toolkit for building AI applications with access to 400+ language models through a unified API.",
    "weeklyDownloads": null,
    "grade": "A",
    "score": 100,
-   "fileCount": 2835,
-   "totalBytes": 6215758,
+   "fileCount": 3047,
+   "totalBytes": 6776497,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -10862,7 +11027,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:44.049Z"
+   "scannedAt": "2026-12-04T03:17:34.336Z"
   },
   "@opentelemetry/instrumentation-openai": {
    "name": "@opentelemetry/instrumentation-openai",
@@ -11235,7 +11400,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:44.765Z"
+   "scannedAt": "2026-12-04T03:17:35.107Z"
   },
   "@peculiar/utils": {
    "name": "@peculiar/utils",
@@ -11332,13 +11497,13 @@
   },
   "@polar-sh/sdk": {
    "name": "@polar-sh/sdk",
-   "version": "1.3.0",
+   "version": "1.4.0",
    "description": "Polar SDK — A billing platform for the intelligence era",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 680653,
    "grade": "C",
    "score": 70,
-   "fileCount": 1082,
-   "totalBytes": 13992260,
+   "fileCount": 1110,
+   "totalBytes": 14312309,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -11348,15 +11513,15 @@
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source (264 files)",
+     "title": "Source map embeds full original source (272 files)",
      "severity": "high",
-     "file": "dist/base-CR_XRB8d.mjs.map",
-     "occurrences": 264,
+     "file": "dist/base-CvgVzMDl.cjs.map",
+     "occurrences": 272,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:43.570Z"
+   "scannedAt": "2026-12-04T03:17:33.971Z"
   },
   "@posthog/ai": {
    "name": "@posthog/ai",
@@ -12083,13 +12248,13 @@
   },
   "@sanity/sdk": {
    "name": "@sanity/sdk",
-   "version": "3.13.0",
+   "version": "3.19.0",
    "description": "Sanity SDK",
-   "weeklyDownloads": 1454493,
+   "weeklyDownloads": 1425469,
    "grade": "C",
    "score": 58,
-   "fileCount": 399,
-   "totalBytes": 4703702,
+   "fileCount": 411,
+   "totalBytes": 4912711,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -12115,7 +12280,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:41.517Z"
+   "scannedAt": "2026-12-04T03:17:31.481Z"
   },
   "@sanity/sdk-react": {
    "name": "@sanity/sdk-react",
@@ -12230,13 +12395,13 @@
   },
   "@schematics/angular": {
    "name": "@schematics/angular",
-   "version": "22.2.7",
+   "version": "22.3.0",
    "description": "Schematics specific to Angular",
-   "weeklyDownloads": 8525612,
+   "weeklyDownloads": 8805692,
    "grade": "B",
    "score": 88,
-   "fileCount": 443,
-   "totalBytes": 1051387,
+   "fileCount": 451,
+   "totalBytes": 1116233,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -12246,15 +12411,15 @@
    "findings": [
     {
      "ruleId": "source-map",
-     "title": "Source map published (109 files)",
+     "title": "Source map published (112 files)",
      "severity": "medium",
      "file": "utility/add-declaration-to-ng-module.js.map",
-     "occurrences": 109,
+     "occurrences": 112,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:32.575Z"
+   "scannedAt": "2026-12-04T03:17:23.033Z"
   },
   "@se-studio/contentful-rest-api": {
    "name": "@se-studio/contentful-rest-api",
@@ -13913,6 +14078,58 @@
    "withheld": 0,
    "scannedAt": "2026-12-02T03:17:24.577Z"
   },
+  "@tanstack/start-plugin-core": {
+   "name": "@tanstack/start-plugin-core",
+   "version": "1.173.0",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": 15955907,
+   "grade": "D",
+   "score": 52,
+   "fileCount": 366,
+   "totalBytes": 2299090,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 3,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (84 files)",
+     "severity": "high",
+     "file": "dist/esm/import-protection/adapterUtils.js.map",
+     "occurrences": 84,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "internal-docs",
+     "title": "Internal documentation",
+     "severity": "medium",
+     "file": "src/import-protection/INTERNALS.md",
+     "occurrences": 1,
+     "advice": "Roadmaps and internal docs can reveal unreleased features. Keep them out of the package."
+    },
+    {
+     "ruleId": "internal-docs",
+     "title": "Internal documentation",
+     "severity": "medium",
+     "file": "src/rsbuild/INTERNALS-import-protection.md",
+     "occurrences": 1,
+     "advice": "Roadmaps and internal docs can reveal unreleased features. Keep them out of the package."
+    },
+    {
+     "ruleId": "internal-docs",
+     "title": "Internal documentation",
+     "severity": "medium",
+     "file": "src/vite/import-protection-plugin/INTERNALS.md",
+     "occurrences": 1,
+     "advice": "Roadmaps and internal docs can reveal unreleased features. Keep them out of the package."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:20.473Z"
+  },
   "@tanstack/store": {
    "name": "@tanstack/store",
    "version": "0.11.3",
@@ -14304,9 +14521,9 @@
   },
   "@tldraw/driver": {
    "name": "@tldraw/driver",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "Imperative API for driving the tldraw editor programmatically.",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 375961,
    "grade": "B",
    "score": 76,
    "fileCount": 15,
@@ -14322,13 +14539,13 @@
      "ruleId": "source-map-embedded",
      "title": "Source map embeds full original source (4 files)",
      "severity": "high",
-     "file": "dist-cjs/index.js.map",
+     "file": "dist-cjs/lib/Driver.js.map",
      "occurrences": 4,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:42.369Z"
+   "scannedAt": "2026-12-04T03:17:32.974Z"
   },
   "@tldraw/editor": {
    "name": "@tldraw/editor",
@@ -15056,13 +15273,13 @@
   },
   "@twilio/voice-sdk": {
    "name": "@twilio/voice-sdk",
-   "version": "2.19.0",
+   "version": "2.19.1",
    "description": "Twilio's JavaScript Voice SDK",
-   "weeklyDownloads": 2283255,
+   "weeklyDownloads": 2329021,
    "grade": "A",
    "score": 92,
    "fileCount": 227,
-   "totalBytes": 3838695,
+   "totalBytes": 3854370,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -15071,7 +15288,7 @@
    },
    "findings": [],
    "withheld": 4,
-   "scannedAt": "2026-11-17T01:45:37.897Z"
+   "scannedAt": "2026-12-04T03:17:27.969Z"
   },
   "@typescript-eslint/eslint-plugin": {
    "name": "@typescript-eslint/eslint-plugin",
@@ -15563,13 +15780,13 @@
   },
   "@vercel/sandbox": {
    "name": "@vercel/sandbox",
-   "version": "4.0.0",
+   "version": "5.1.0",
    "description": "Software Development Kit for Vercel Sandbox",
-   "weeklyDownloads": 7628356,
+   "weeklyDownloads": 6313767,
    "grade": "C",
    "score": 70,
-   "fileCount": 229,
-   "totalBytes": 1721511,
+   "fileCount": 231,
+   "totalBytes": 1695737,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -15587,7 +15804,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:31.708Z"
+   "scannedAt": "2026-12-04T03:17:22.511Z"
   },
   "@vibiz/sdk": {
    "name": "@vibiz/sdk",
@@ -15981,13 +16198,13 @@
   },
   "@zapier/zapier-sdk": {
    "name": "@zapier/zapier-sdk",
-   "version": "0.126.1",
+   "version": "0.130.3",
    "description": "Complete Zapier SDK - combines all Zapier SDK packages",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 551436,
    "grade": "A",
    "score": 100,
    "fileCount": 34,
-   "totalBytes": 7551252,
+   "totalBytes": 7730935,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -15996,7 +16213,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:41.963Z"
+   "scannedAt": "2026-12-04T03:17:32.306Z"
   },
   "@zapier/zapier-sdk-core": {
    "name": "@zapier/zapier-sdk-core",
@@ -19550,6 +19767,25 @@
    "withheld": 9,
    "scannedAt": "2026-11-25T03:17:35.043Z"
   },
+  "flint-chart": {
+   "name": "flint-chart",
+   "version": "1.1.1",
+   "description": "Semantic-level visualization library that compiles data + semantic types for Vega-Lite, ECharts, Chart.js, Plotly, and Excel.",
+   "weeklyDownloads": 113400,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 645,
+   "totalBytes": 63652211,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:12.856Z"
+  },
   "fork-ts-checker-webpack-plugin": {
    "name": "fork-ts-checker-webpack-plugin",
    "version": "9.2.0",
@@ -20188,7 +20424,7 @@
   },
   "ibm-cloud-sdk-core": {
    "name": "ibm-cloud-sdk-core",
-   "version": "5.9.4",
+   "version": "5.9.5",
    "description": "Core functionality to support SDKs generated with IBM's OpenAPI SDK Generator.",
    "weeklyDownloads": null,
    "grade": "A",
@@ -20203,7 +20439,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:44.372Z"
+   "scannedAt": "2026-12-04T03:17:34.754Z"
   },
   "import-local": {
    "name": "import-local",
@@ -20983,7 +21219,7 @@
    "name": "launchdarkly-react-client-sdk",
    "version": "3.9.4",
    "description": "LaunchDarkly SDK for React",
-   "weeklyDownloads": 1926332,
+   "weeklyDownloads": 1896263,
    "grade": "C",
    "score": 70,
    "fileCount": 35,
@@ -21013,7 +21249,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:38.875Z"
+   "scannedAt": "2026-12-04T03:17:29.005Z"
   },
   "linkifyjs": {
    "name": "linkifyjs",
@@ -22061,13 +22297,13 @@
   },
   "octokit": {
    "name": "octokit",
-   "version": "5.0.5",
+   "version": "5.0.7",
    "description": "The all-batteries-included GitHub SDK for Browsers, Node.js, and Deno",
-   "weeklyDownloads": 4016073,
+   "weeklyDownloads": 3836405,
    "grade": "D",
    "score": 45,
    "fileCount": 13,
-   "totalBytes": 52027,
+   "totalBytes": 51905,
    "counts": {
     "critical": 1,
     "high": 1,
@@ -22085,7 +22321,7 @@
     }
    ],
    "withheld": 1,
-   "scannedAt": "2026-11-17T01:45:36.844Z"
+   "scannedAt": "2026-12-04T03:17:26.702Z"
   },
   "odoo-xmlrpc-ts": {
    "name": "odoo-xmlrpc-ts",
@@ -22815,6 +23051,25 @@
    "withheld": 0,
    "scannedAt": "2026-11-17T01:46:04.924Z"
   },
+  "polished": {
+   "name": "polished",
+   "version": "4.3.1",
+   "description": "A lightweight toolset for writing styles in Javascript.",
+   "weeklyDownloads": 13118607,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 330,
+   "totalBytes": 2795612,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-04T03:17:20.680Z"
+  },
   "postcss-js": {
    "name": "postcss-js",
    "version": "5.1.1",
@@ -22857,7 +23112,7 @@
    "name": "postman-collection",
    "version": "5.3.1",
    "description": "Enables developers to use a unified Postman Collection format Object across projects",
-   "weeklyDownloads": 2276045,
+   "weeklyDownloads": 2180528,
    "grade": "A",
    "score": 100,
    "fileCount": 43,
@@ -22870,7 +23125,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:36.677Z"
+   "scannedAt": "2026-12-04T03:17:26.464Z"
   },
   "powershell-utils": {
    "name": "powershell-utils",
@@ -25382,13 +25637,13 @@
   },
   "typesense": {
    "name": "typesense",
-   "version": "3.2.0",
+   "version": "3.3.0",
    "description": "Javascript Library for Typesense",
    "weeklyDownloads": null,
    "grade": "C",
    "score": 58,
    "fileCount": 280,
-   "totalBytes": 2325383,
+   "totalBytes": 2480156,
    "counts": {
     "critical": 0,
     "high": 2,
@@ -25422,7 +25677,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:44.883Z"
+   "scannedAt": "2026-12-04T03:17:35.218Z"
   },
   "typia": {
    "name": "typia",

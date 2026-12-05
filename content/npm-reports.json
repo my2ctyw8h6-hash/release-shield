@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T03:17:35.221Z",
+ "generatedAt": "2026-12-05T03:17:37.434Z",
  "reports": {
   "@0xinsider/sdk": {
    "name": "@0xinsider/sdk",
@@ -2499,13 +2499,13 @@
   },
   "@argos-ci/core": {
    "name": "@argos-ci/core",
-   "version": "6.9.0",
+   "version": "7.1.0",
    "description": "Node.js SDK for visual testing with Argos.",
    "weeklyDownloads": null,
    "grade": "A",
    "score": 100,
    "fileCount": 6,
-   "totalBytes": 102569,
+   "totalBytes": 113010,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -2514,7 +2514,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:46:01.908Z"
+   "scannedAt": "2026-12-05T03:17:37.433Z"
   },
   "@arizeai/openinference-core": {
    "name": "@arizeai/openinference-core",
@@ -4029,13 +4029,13 @@
   },
   "@clerk/express": {
    "name": "@clerk/express",
-   "version": "2.1.91",
+   "version": "2.1.103",
    "description": "Clerk server SDK for usage with Express",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 588676,
    "grade": "C",
    "score": 73,
    "fileCount": 27,
-   "totalBytes": 125657,
+   "totalBytes": 125664,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -4053,7 +4053,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:57.601Z"
+   "scannedAt": "2026-12-05T03:17:33.899Z"
   },
   "@clerk/mcp-tools": {
    "name": "@clerk/mcp-tools",
@@ -4159,13 +4159,13 @@
   },
   "@cloudflare/ai-chat": {
    "name": "@cloudflare/ai-chat",
-   "version": "0.12.2",
+   "version": "0.12.4",
    "description": "Cloudflare Agents (x) AI SDK Chat",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 720724,
    "grade": "C",
    "score": 70,
    "fileCount": 13,
-   "totalBytes": 698658,
+   "totalBytes": 348187,
    "counts": {
     "critical": 0,
     "high": 2,
@@ -4191,7 +4191,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:51.953Z"
+   "scannedAt": "2026-12-05T03:17:25.647Z"
   },
   "@cloudflare/codemode": {
    "name": "@cloudflare/codemode",
@@ -4998,7 +4998,7 @@
    "name": "@deepgram/captions",
    "version": "1.2.0",
    "description": "Node implementation of Deepgram's WebVTT and SRT formatting. Given a transcription, this package can return a valid string to store as WebVTT or SRT caption files.",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 731110,
    "grade": "B",
    "score": 88,
    "fileCount": 76,
@@ -5020,7 +5020,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:53.366Z"
+   "scannedAt": "2026-12-05T03:17:27.563Z"
   },
   "@devcycle/nodejs-server-sdk": {
    "name": "@devcycle/nodejs-server-sdk",
@@ -6022,7 +6022,7 @@
    "name": "@fullstory/browser",
    "version": "2.1.2",
    "description": "The official Fullstory browser SDK",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 1205301,
    "grade": "A",
    "score": 100,
    "fileCount": 11,
@@ -6035,7 +6035,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:46.454Z"
+   "scannedAt": "2026-12-05T03:17:18.158Z"
   },
   "@gala-chain/launchpad-sdk": {
    "name": "@gala-chain/launchpad-sdk",
@@ -6069,7 +6069,7 @@
    "name": "@gemini-wallet/core",
    "version": "0.3.2",
    "description": "Core SDK for Gemini Wallet integration with popup communication",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 933118,
    "grade": "C",
    "score": 70,
    "fileCount": 39,
@@ -6099,7 +6099,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:50.824Z"
+   "scannedAt": "2026-12-05T03:17:24.048Z"
   },
   "@genkit-ai/anthropic": {
    "name": "@genkit-ai/anthropic",
@@ -6311,7 +6311,7 @@
    "name": "@graphiql/react",
    "version": "1.0.2",
    "description": "[Changelog](https://github.com/graphql/graphiql/blob/main/packages/graphiql-react/CHANGELOG.md) | [API Docs](https://graphiql-test.netlify.app/typedoc/modules/graphiql_react.html) | [NPM](https://www.",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 1532905,
    "grade": "C",
    "score": 70,
    "fileCount": 256,
@@ -6333,7 +6333,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:46.817Z"
+   "scannedAt": "2026-12-05T03:17:18.600Z"
   },
   "@helicone/ai-sdk-provider": {
    "name": "@helicone/ai-sdk-provider",
@@ -8091,13 +8091,13 @@
   },
   "@larksuiteoapi/node-sdk": {
    "name": "@larksuiteoapi/node-sdk",
-   "version": "1.76.0",
+   "version": "1.77.0",
    "description": "larksuite open sdk for nodejs",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 774198,
    "grade": "A",
    "score": 100,
    "fileCount": 7,
-   "totalBytes": 30259126,
+   "totalBytes": 30263806,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -8106,17 +8106,17 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:47.827Z"
+   "scannedAt": "2026-12-05T03:17:19.995Z"
   },
   "@launchdarkly/js-client-sdk": {
    "name": "@launchdarkly/js-client-sdk",
-   "version": "4.14.2",
+   "version": "4.14.5",
    "description": "LaunchDarkly SDK for JavaScript in Browsers",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 824873,
    "grade": "B",
    "score": 76,
    "fileCount": 18,
-   "totalBytes": 1886668,
+   "totalBytes": 1912881,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -8134,7 +8134,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:53.817Z"
+   "scannedAt": "2026-12-05T03:17:28.099Z"
   },
   "@launchdarkly/mcp-server": {
    "name": "@launchdarkly/mcp-server",
@@ -8232,13 +8232,13 @@
   },
   "@line/bot-sdk": {
    "name": "@line/bot-sdk",
-   "version": "11.4.0",
+   "version": "11.5.0",
    "description": "Node.js SDK for LINE Messaging API",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 1045497,
    "grade": "B",
    "score": 88,
    "fileCount": 3523,
-   "totalBytes": 4070252,
+   "totalBytes": 4074046,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -8256,7 +8256,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:47.214Z"
+   "scannedAt": "2026-12-05T03:17:19.323Z"
   },
   "@listr2/prompt-adapter-inquirer": {
    "name": "@listr2/prompt-adapter-inquirer",
@@ -8360,7 +8360,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:46:00.492Z"
+   "scannedAt": "2026-12-05T03:17:36.569Z"
   },
   "@lovable.dev/ai-gateway": {
    "name": "@lovable.dev/ai-gateway",
@@ -8432,7 +8432,7 @@
    "name": "@mapbox/mapbox-sdk",
    "version": "0.16.2",
    "description": "JS SDK for accessing Mapbox APIs",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 457103,
    "grade": "A",
    "score": 100,
    "fileCount": 69,
@@ -8445,7 +8445,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:58.284Z"
+   "scannedAt": "2026-12-05T03:17:34.492Z"
   },
   "@mastra/ai-sdk": {
    "name": "@mastra/ai-sdk",
@@ -9465,6 +9465,25 @@
    "withheld": 0,
    "scannedAt": "2026-12-04T03:17:19.764Z"
   },
+  "@mui/styled-engine": {
+   "name": "@mui/styled-engine",
+   "version": "9.6.0",
+   "description": "styled() API wrapper package for emotion.",
+   "weeklyDownloads": 15504976,
+   "grade": "A",
+   "score": 100,
+   "fileCount": 24,
+   "totalBytes": 103862,
+   "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [],
+   "withheld": 0,
+   "scannedAt": "2026-12-05T03:17:15.764Z"
+  },
   "@mui/system": {
    "name": "@mui/system",
    "version": "9.6.0",
@@ -9670,13 +9689,13 @@
   },
   "@neon/sdk": {
    "name": "@neon/sdk",
-   "version": "7.13.1",
+   "version": "7.21.0",
    "description": "The official TypeScript SDK for the Neon API, generated from Neon's OpenAPI specification. A modern, fetch-based replacement for @neondatabase/api-client.",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 839876,
    "grade": "C",
    "score": 58,
-   "fileCount": 238,
-   "totalBytes": 2842189,
+   "fileCount": 246,
+   "totalBytes": 2963324,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -9686,23 +9705,23 @@
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source (54 files)",
+     "title": "Source map embeds full original source (56 files)",
      "severity": "high",
      "file": "dist/neon/resources/account.js.map",
-     "occurrences": 54,
+     "occurrences": 56,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
     {
      "ruleId": "source-map",
-     "title": "Source map published (60 files)",
+     "title": "Source map published (62 files)",
      "severity": "medium",
      "file": "dist/neon/resources/account.d.ts.map",
-     "occurrences": 60,
+     "occurrences": 62,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:50.530Z"
+   "scannedAt": "2026-12-05T03:17:23.619Z"
   },
   "@neondatabase/auth": {
    "name": "@neondatabase/auth",
@@ -11581,13 +11600,13 @@
   },
   "@prisma/management-api-sdk": {
    "name": "@prisma/management-api-sdk",
-   "version": "1.96.0",
+   "version": "1.110.0",
    "description": "TypeScript SDK for the Prisma Developer Platform Management API",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 735860,
    "grade": "C",
    "score": 70,
    "fileCount": 8,
-   "totalBytes": 1607674,
+   "totalBytes": 1691835,
    "counts": {
     "critical": 0,
     "high": 2,
@@ -11613,7 +11632,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:55.008Z"
+   "scannedAt": "2026-12-05T03:17:29.537Z"
   },
   "@promptbook/utils": {
    "name": "@promptbook/utils",
@@ -12130,7 +12149,7 @@
    "name": "@safe-global/safe-apps-sdk",
    "version": "9.1.0",
    "description": "SDK developed to integrate third-party apps with Safe app.",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 1545623,
    "grade": "B",
    "score": 88,
    "fileCount": 200,
@@ -12152,7 +12171,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:45.022Z"
+   "scannedAt": "2026-12-05T03:17:16.082Z"
   },
   "@salesforce/agents": {
    "name": "@salesforce/agents",
@@ -12284,13 +12303,13 @@
   },
   "@sanity/sdk-react": {
    "name": "@sanity/sdk-react",
-   "version": "3.13.0",
+   "version": "3.19.0",
    "description": "Sanity SDK React toolkit for Content OS",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 782523,
    "grade": "C",
    "score": 62,
-   "fileCount": 305,
-   "totalBytes": 2167031,
+   "fileCount": 303,
+   "totalBytes": 2177768,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -12316,7 +12335,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:53.070Z"
+   "scannedAt": "2026-12-05T03:17:27.308Z"
   },
   "@sap-ux/fiori-docs-embeddings": {
    "name": "@sap-ux/fiori-docs-embeddings",
@@ -12522,6 +12541,122 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-18T03:17:34.251Z"
+  },
+  "@settlemint/sdk-blockscout": {
+   "name": "@settlemint/sdk-blockscout",
+   "version": "2.6.12",
+   "description": "Blockscout integration module for SettleMint SDK, enabling blockchain explorer and analytics functionality",
+   "weeklyDownloads": 9461,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 9,
+   "totalBytes": 31193,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/blockscout.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/blockscout.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-05T03:17:11.624Z"
+  },
+  "@settlemint/sdk-js": {
+   "name": "@settlemint/sdk-js",
+   "version": "2.6.12",
+   "description": "Core JavaScript SDK for integrating SettleMint's blockchain platform services into your applications",
+   "weeklyDownloads": 10821,
+   "grade": "C",
+   "score": 70,
+   "fileCount": 9,
+   "totalBytes": 3753210,
+   "counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/settlemint.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/settlemint.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-05T03:17:09.801Z"
+  },
+  "@settlemint/sdk-portal": {
+   "name": "@settlemint/sdk-portal",
+   "version": "2.6.12",
+   "description": "Portal API client module for SettleMint SDK, providing access to smart contract portal services and APIs",
+   "weeklyDownloads": 11001,
+   "grade": "C",
+   "score": 55,
+   "fileCount": 12,
+   "totalBytes": 161910,
+   "counts": {
+    "critical": 0,
+    "high": 3,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/browser/portal.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/portal.cjs.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    },
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source",
+     "severity": "high",
+     "file": "dist/portal.js.map",
+     "occurrences": 1,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-05T03:17:10.832Z"
   },
   "@shikijs/stream": {
    "name": "@shikijs/stream",
@@ -12797,7 +12932,7 @@
    "name": "@splitsoftware/splitio",
    "version": "11.12.1",
    "description": "Split SDK",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 600563,
    "grade": "A",
    "score": 100,
    "fileCount": 104,
@@ -12810,17 +12945,17 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:57.175Z"
+   "scannedAt": "2026-12-05T03:17:32.947Z"
   },
   "@splitsoftware/splitio-commons": {
    "name": "@splitsoftware/splitio-commons",
-   "version": "3.2.0",
+   "version": "3.3.0",
    "description": "Split JavaScript SDK common components",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 738734,
    "grade": "A",
    "score": 98,
    "fileCount": 852,
-   "totalBytes": 2327564,
+   "totalBytes": 2339222,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -12829,7 +12964,7 @@
    },
    "findings": [],
    "withheld": 1,
-   "scannedAt": "2026-11-17T01:45:54.389Z"
+   "scannedAt": "2026-12-05T03:17:28.631Z"
   },
   "@splitsoftware/splitio-react": {
    "name": "@splitsoftware/splitio-react",
@@ -13004,13 +13139,13 @@
   },
   "@strands-agents/sdk": {
    "name": "@strands-agents/sdk",
-   "version": "1.25.0",
+   "version": "1.28.0",
    "description": "TypeScript SDK for Strands Agents framework",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 785581,
    "grade": "B",
    "score": 88,
-   "fileCount": 1217,
-   "totalBytes": 5286569,
+   "fileCount": 1265,
+   "totalBytes": 5700678,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -13020,15 +13155,15 @@
    "findings": [
     {
      "ruleId": "source-map",
-     "title": "Source map published (606 files)",
+     "title": "Source map published (630 files)",
      "severity": "medium",
      "file": "dist/src/a2a/a2a-agent.d.ts.map",
-     "occurrences": 606,
+     "occurrences": 630,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:54.723Z"
+   "scannedAt": "2026-12-05T03:17:29.145Z"
   },
   "@supabase/realtime-js": {
    "name": "@supabase/realtime-js",
@@ -13183,7 +13318,7 @@
    "name": "@superset-ui/embedded-sdk",
    "version": "0.4.0",
    "description": "SDK for embedding resources from Superset into your own application",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 330502,
    "grade": "C",
    "score": 72,
    "fileCount": 22,
@@ -13205,7 +13340,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:59.302Z"
+   "scannedAt": "2026-12-05T03:17:35.709Z"
   },
   "@svgr/core": {
    "name": "@svgr/core",
@@ -13838,6 +13973,34 @@
    ],
    "withheld": 0,
    "scannedAt": "2026-11-30T03:17:12.959Z"
+  },
+  "@tanstack/react-start": {
+   "name": "@tanstack/react-start",
+   "version": "1.170.0",
+   "description": "Modern and scalable routing for React applications",
+   "weeklyDownloads": 16574064,
+   "grade": "B",
+   "score": 75,
+   "fileCount": 92,
+   "totalBytes": 106600,
+   "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+   },
+   "findings": [
+    {
+     "ruleId": "source-map-embedded",
+     "title": "Source map embeds full original source (5 files)",
+     "severity": "high",
+     "file": "dist/esm/plugin/rsbuild.js.map",
+     "occurrences": 5,
+     "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
+    }
+   ],
+   "withheld": 0,
+   "scannedAt": "2026-12-05T03:17:15.606Z"
   },
   "@tanstack/react-start-server": {
    "name": "@tanstack/react-start-server",
@@ -14549,13 +14712,13 @@
   },
   "@tldraw/editor": {
    "name": "@tldraw/editor",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (editor).",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 852206,
    "grade": "C",
    "score": 59,
-   "fileCount": 994,
-   "totalBytes": 8631461,
+   "fileCount": 999,
+   "totalBytes": 8700350,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -14565,29 +14728,29 @@
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source (362 files)",
+     "title": "Source map embeds full original source (364 files)",
      "severity": "high",
-     "file": "dist-cjs/index.js.map",
-     "occurrences": 362,
+     "file": "dist-cjs/lib/utils/sync/alerts.js.map",
+     "occurrences": 364,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
     {
      "ruleId": "source-map",
      "title": "Source map published (8 files)",
      "severity": "medium",
-     "file": "dist-esm/lib/editor/managers/PerformanceManager/perf-types.mjs.map",
+     "file": "dist-esm/lib/editor/types/clipboard-types.mjs.map",
      "occurrences": 8,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:45.880Z"
+   "scannedAt": "2026-12-05T03:17:17.342Z"
   },
   "@tldraw/state": {
    "name": "@tldraw/state",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (state).",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 714919,
    "grade": "C",
    "score": 70,
    "fileCount": 97,
@@ -14603,19 +14766,19 @@
      "ruleId": "source-map-embedded",
      "title": "Source map embeds full original source (30 files)",
      "severity": "high",
-     "file": "dist-cjs/index.js.map",
+     "file": "dist-cjs/lib/ArraySet.js.map",
      "occurrences": 30,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:48.986Z"
+   "scannedAt": "2026-12-05T03:17:21.332Z"
   },
   "@tldraw/state-react": {
    "name": "@tldraw/state-react",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (react bindings for state).",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 615222,
    "grade": "C",
    "score": 70,
    "fileCount": 53,
@@ -14637,17 +14800,17 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:52.414Z"
+   "scannedAt": "2026-12-05T03:17:26.220Z"
   },
   "@tldraw/store": {
    "name": "@tldraw/store",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (store).",
-   "weeklyDownloads": 759331,
+   "weeklyDownloads": 718399,
    "grade": "C",
    "score": 70,
    "fileCount": 110,
-   "totalBytes": 1666128,
+   "totalBytes": 1666065,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -14659,19 +14822,19 @@
      "ruleId": "source-map-embedded",
      "title": "Source map embeds full original source (34 files)",
      "severity": "high",
-     "file": "dist-cjs/index.js.map",
+     "file": "dist-cjs/lib/AtomMap.js.map",
      "occurrences": 34,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:56.418Z"
+   "scannedAt": "2026-12-05T03:17:31.692Z"
   },
   "@tldraw/sync": {
    "name": "@tldraw/sync",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (multiplayer sync react bindings).",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 290998,
    "grade": "C",
    "score": 73,
    "fileCount": 24,
@@ -14693,17 +14856,17 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:55.679Z"
+   "scannedAt": "2026-12-05T03:17:30.818Z"
   },
   "@tldraw/sync-core": {
    "name": "@tldraw/sync-core",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (multiplayer sync).",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 279111,
    "grade": "C",
    "score": 64,
    "fileCount": 131,
-   "totalBytes": 1967601,
+   "totalBytes": 1993194,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -14715,7 +14878,7 @@
      "ruleId": "source-map-embedded",
      "title": "Source map embeds full original source (39 files)",
      "severity": "high",
-     "file": "dist-cjs/index.js.map",
+     "file": "dist-cjs/lib/chunk.js.map",
      "occurrences": 39,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
@@ -14729,7 +14892,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:50.102Z"
+   "scannedAt": "2026-12-05T03:17:22.959Z"
   },
   "@tldraw/tldraw": {
    "name": "@tldraw/tldraw",
@@ -14769,13 +14932,13 @@
   },
   "@tldraw/tlschema": {
    "name": "@tldraw/tlschema",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (schema).",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 904753,
    "grade": "C",
    "score": 60,
-   "fileCount": 342,
-   "totalBytes": 2391598,
+   "fileCount": 348,
+   "totalBytes": 2462969,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -14785,33 +14948,33 @@
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source (125 files)",
+     "title": "Source map embeds full original source (127 files)",
      "severity": "high",
-     "file": "dist-cjs/TLStore.js.map",
-     "occurrences": 125,
+     "file": "dist-cjs/misc/b64Vecs.js.map",
+     "occurrences": 127,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
     {
      "ruleId": "source-map",
      "title": "Source map published (5 files)",
      "severity": "medium",
-     "file": "dist-esm/records/TLRecord.mjs.map",
+     "file": "dist-esm/shapes/ShapeWithCrop.mjs.map",
      "occurrences": 5,
      "advice": "Source maps expose original file names and structure, and can reconstruct source. Strip *.map from release builds or upload them privately to your error tracker."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:49.561Z"
+   "scannedAt": "2026-12-05T03:17:22.033Z"
   },
   "@tldraw/utils": {
    "name": "@tldraw/utils",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "tldraw infinite canvas SDK (private utilities).",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 898081,
    "grade": "C",
    "score": 58,
    "fileCount": 239,
-   "totalBytes": 1195393,
+   "totalBytes": 1197079,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -14823,7 +14986,7 @@
      "ruleId": "source-map-embedded",
      "title": "Source map embeds full original source (78 files)",
      "severity": "high",
-     "file": "dist-cjs/index.js.map",
+     "file": "dist-cjs/lib/media/apng.js.map",
      "occurrences": 78,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
@@ -14845,17 +15008,17 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:48.421Z"
+   "scannedAt": "2026-12-05T03:17:20.759Z"
   },
   "@tldraw/validate": {
    "name": "@tldraw/validate",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "A runtime validation library by tldraw.",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 718644,
    "grade": "B",
    "score": 76,
    "fileCount": 33,
-   "totalBytes": 495983,
+   "totalBytes": 500042,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -14873,7 +15036,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:52.882Z"
+   "scannedAt": "2026-12-05T03:17:26.773Z"
   },
   "@tobilu/qmd": {
    "name": "@tobilu/qmd",
@@ -16162,13 +16325,13 @@
   },
   "@zapier/kitcore": {
    "name": "@zapier/kitcore",
-   "version": "0.23.0",
+   "version": "0.27.0",
    "description": "Plugin framework for building SDKs.",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 516706,
    "grade": "C",
    "score": 70,
    "fileCount": 10,
-   "totalBytes": 2165827,
+   "totalBytes": 2251281,
    "counts": {
     "critical": 0,
     "high": 2,
@@ -16194,7 +16357,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:58.653Z"
+   "scannedAt": "2026-12-05T03:17:35.058Z"
   },
   "@zapier/zapier-sdk": {
    "name": "@zapier/zapier-sdk",
@@ -16219,7 +16382,7 @@
    "name": "@zapier/zapier-sdk-core",
    "version": "0.21.0",
    "description": "Core schemas and TypeScript types for the Zapier SDK API",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 629585,
    "grade": "C",
    "score": 70,
    "fileCount": 79,
@@ -16241,7 +16404,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:56.714Z"
+   "scannedAt": "2026-12-05T03:17:32.285Z"
   },
   "@zereight/mcp-gitlab": {
    "name": "@zereight/mcp-gitlab",
@@ -19382,13 +19545,13 @@
   },
   "facebook-nodejs-business-sdk": {
    "name": "facebook-nodejs-business-sdk",
-   "version": "26.0.3",
+   "version": "27.0.0",
    "description": "SDK for the Facebook Marketing API in Javascript and Node.js",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 539026,
    "grade": "B",
    "score": 83,
-   "fileCount": 1389,
-   "totalBytes": 37402015,
+   "fileCount": 1408,
+   "totalBytes": 37791613,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -19430,7 +19593,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:59.605Z"
+   "scannedAt": "2026-12-05T03:17:36.121Z"
   },
   "fallow": {
    "name": "fallow",
@@ -19695,13 +19858,13 @@
   },
   "firecrawl": {
    "name": "firecrawl",
-   "version": "4.54.0",
-   "description": "JavaScript SDK for Firecrawl, the context API for AI agents: search, scrape, parse, crawl, map, and interact with the web, run Agent and Monitor jobs, and search scientific papers (PubMed, bioRxiv, me",
-   "weeklyDownloads": null,
+   "version": "4.58.0",
+   "description": "JavaScript SDK for Firecrawl, the knowledge infrastructure to make your agents smarter. Search, scrape and interact with the web, plus Firecrawl Alexandria, our library of everything else.",
+   "weeklyDownloads": 1181811,
    "grade": "A",
    "score": 100,
    "fileCount": 103,
-   "totalBytes": 1174863,
+   "totalBytes": 1188421,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -19710,7 +19873,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:45.098Z"
+   "scannedAt": "2026-12-05T03:17:16.431Z"
   },
   "firecrawl-mcp": {
    "name": "firecrawl-mcp",
@@ -20283,13 +20446,13 @@
   },
   "hud-sdk": {
    "name": "hud-sdk",
-   "version": "1.12.4",
+   "version": "1.12.8",
    "description": "Hud's Node SDK",
-   "weeklyDownloads": 392656,
+   "weeklyDownloads": null,
    "grade": "A",
    "score": 100,
    "fileCount": 63,
-   "totalBytes": 30146252,
+   "totalBytes": 30161723,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -20298,7 +20461,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:46:01.605Z"
+   "scannedAt": "2026-12-05T03:17:37.133Z"
   },
   "human-signals": {
    "name": "human-signals",
@@ -21818,13 +21981,13 @@
   },
   "mercadopago": {
    "name": "mercadopago",
-   "version": "3.6.2",
+   "version": "3.7.0",
    "description": "Mercadopago SDK for Node.js",
    "weeklyDownloads": null,
    "grade": "A",
    "score": 100,
-   "fileCount": 395,
-   "totalBytes": 547679,
+   "fileCount": 399,
+   "totalBytes": 562785,
    "counts": {
     "critical": 0,
     "high": 0,
@@ -21833,7 +21996,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:46:00.818Z"
+   "scannedAt": "2026-12-05T03:17:36.626Z"
   },
   "metaharness": {
    "name": "metaharness",
@@ -21886,7 +22049,7 @@
    "name": "microsoft-cognitiveservices-speech-sdk",
    "version": "1.53.0",
    "description": "Microsoft Cognitive Services Speech SDK for JavaScript",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 736633,
    "grade": "C",
    "score": 73,
    "fileCount": 818,
@@ -21916,7 +22079,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:55.227Z"
+   "scannedAt": "2026-12-05T03:17:30.072Z"
   },
   "mixpanel-react-native": {
    "name": "mixpanel-react-native",
@@ -23464,13 +23627,13 @@
   },
   "railway": {
    "name": "railway",
-   "version": "3.17.0",
+   "version": "3.20.3",
    "description": "TypeScript SDK for Railway.",
-   "weeklyDownloads": 1209256,
+   "weeklyDownloads": 1291064,
    "grade": "C",
    "score": 73,
    "fileCount": 23,
-   "totalBytes": 2239195,
+   "totalBytes": 2620965,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -23488,7 +23651,7 @@
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:46.157Z"
+   "scannedAt": "2026-12-05T03:17:17.741Z"
   },
   "rapidoc": {
    "name": "rapidoc",
@@ -24421,7 +24584,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:59.720Z"
+   "scannedAt": "2026-12-05T03:17:36.232Z"
   },
   "semantic-release-ai-notes": {
    "name": "semantic-release-ai-notes",
@@ -24972,7 +25135,7 @@
    "name": "tencentcloud-sdk-nodejs-common",
    "version": "4.1.220",
    "description": "腾讯云 API NODEJS SDK",
-   "weeklyDownloads": null,
+   "weeklyDownloads": 236989,
    "grade": "A",
    "score": 100,
    "fileCount": 42,
@@ -24985,7 +25148,7 @@
    },
    "findings": [],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:47.402Z"
+   "scannedAt": "2026-12-05T03:17:19.563Z"
   },
   "tencentcloud-sdk-nodejs-kms": {
    "name": "tencentcloud-sdk-nodejs-kms",
@@ -25093,13 +25256,13 @@
   },
   "tldraw": {
    "name": "tldraw",
-   "version": "5.6.1",
+   "version": "5.7.0",
    "description": "A tiny little drawing editor.",
-   "weeklyDownloads": 681682,
+   "weeklyDownloads": 638820,
    "grade": "D",
    "score": 48,
-   "fileCount": 1961,
-   "totalBytes": 15666462,
+   "fileCount": 2097,
+   "totalBytes": 16727700,
    "counts": {
     "critical": 0,
     "high": 1,
@@ -25109,10 +25272,10 @@
    "findings": [
     {
      "ruleId": "source-map-embedded",
-     "title": "Source map embeds full original source (673 files)",
+     "title": "Source map embeds full original source (719 files)",
      "severity": "high",
-     "file": "dist-cjs/index.js.map",
-     "occurrences": 673,
+     "file": "dist-cjs/lib/ui/components/A11y.js.map",
+     "occurrences": 719,
      "advice": "Anyone can rebuild your original, unminified source from this file. Remove it from the release."
     },
     {
@@ -25143,13 +25306,13 @@
      "ruleId": "test-coverage",
      "title": "Coverage / test output (9 files)",
      "severity": "low",
-     "file": "src/lib/shapes/line/__snapshots__/LineShapeUtil.test.tsx.snap",
+     "file": "src/lib/utils/tldr/__snapshots__/buildFromV1Document.test.ts.snap",
      "occurrences": 9,
      "advice": "Coverage output bloats the package and can embed full source."
     }
    ],
    "withheld": 0,
-   "scannedAt": "2026-11-17T01:45:51.616Z"
+   "scannedAt": "2026-12-05T03:17:24.913Z"
   },
   "tldts": {
    "name": "tldts",
